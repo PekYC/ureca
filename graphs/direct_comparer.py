@@ -1,10 +1,20 @@
+"""
+    Given 2 xml files, convert to networkX graph, then conver to vector, 
+    and compare similarity
+"""
+
+
 import networkx as nx
-from xml_to_graph import parse_drawio_xml, merge_attributes_into_dictionary
-from vectoriser import convert_to_vector, compute_similarity
+from utils import (
+    parse_drawio_xml,
+    merge_attributes_into_dictionary,
+    convert_to_vector,
+    compute_similarity,
+)
 import os
 
-base_path = "data/submissions"
-original_file = "102-3-48.xml"
+base_path = "data/Lab 3 Final"
+original_file = "102-6-48.xml"
 compare_file = "114-1-48.xml"
 
 def make_graph(xml_file):
@@ -34,7 +44,7 @@ compare_vector = convert_to_vector(compare_graph)
 
 k1 = original_vector.keys()
 print(original_vector)
-exit()
+
 k2 = compare_vector.keys()
 print("Keys in both:")
 print(k1&k2)

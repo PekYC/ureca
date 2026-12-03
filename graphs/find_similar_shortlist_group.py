@@ -1,11 +1,21 @@
+"""
+    Same as find_similar_shortlist.py, but use a for loop for all possible target files.
+    (O(n^2))
+"""
+
+
 import networkx as nx
-from xml_to_graph import parse_drawio_xml, merge_attributes_into_dictionary
-from vectoriser import convert_to_vector, compute_similarity
+from utils import (
+    parse_drawio_xml,
+    merge_attributes_into_dictionary,
+    convert_to_vector,
+    compute_similarity,
+)
 import os
 import re
 from itertools import combinations
 
-base_path = "data/submissions_1e"
+base_path = "data/Lab 3 Final"
 threshold = 0.95
 passed = []
 

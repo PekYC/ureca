@@ -1,8 +1,14 @@
+"""
+    Convert an xml file to networkX graph, show connections in terminal and 
+    show display in plt.
+"""
+
+
 import networkx as nx
 import matplotlib.pyplot as plt
-from xml_to_graph import parse_drawio_xml, merge_attributes_into_dictionary
+from utils import parse_drawio_xml, merge_attributes_into_dictionary
 
-nodes, edges = parse_drawio_xml("data/data.xml")
+nodes, edges = parse_drawio_xml("data/experiments/data.xml")
 print(f"Extracted {len(nodes)} nodes and {len(edges)} connections.")
 
 print("Merging attributes...")

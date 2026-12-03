@@ -1,17 +1,21 @@
 """
     For a given file in "target_file", return the similarity scores of all
-    other xml comparisons above a certain threshold.
+    other xml comparisons above a certain threshold. (O(n))
 """
 
 import networkx as nx
-from xml_to_graph import parse_drawio_xml, merge_attributes_into_dictionary
-from vectoriser import convert_to_vector, compute_similarity
+from utils import (
+    parse_drawio_xml,
+    merge_attributes_into_dictionary,
+    convert_to_vector,
+    compute_similarity,
+)
 import os
 import re
 
-base_path = "data/submissions"
+base_path = "data/Lab 3 Final"
 target_file = "55-5-48.xml"
-threshold = 0.85
+threshold = 0.95
 passed = []
 
 nodes, edges = parse_drawio_xml(os.path.join(base_path, target_file))

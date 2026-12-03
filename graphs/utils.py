@@ -1,6 +1,22 @@
-import xml.etree.ElementTree as ET
+"""
+parse_drawio_xml: util function that converts 1 xml file into a dict of nodes, 
+and list of edges.
+
+merge_attributes_into_dictionary: util function that takes a dict of nodes and
+list of edges and makes it more compact.
+
+convert_to_vector: util function that converts a graph to an Exas vector
+
+compute_similarity: dot product
+"""
+
 import math
 import re
+import xml.etree.ElementTree as ET
+from collections import Counter
+
+import numpy as np
+
 
 def parse_drawio_xml(file_path):
     tree = ET.parse(file_path)
@@ -56,14 +72,6 @@ def parse_drawio_xml(file_path):
                 min_dist = dist
                 closest_node = node_id
 
-
-#         print(f"Mid angle: {mid_angle} (0-1)\n\
-# rotation: {orientation}\n\
-# direction: {direction}\n\
-# offset_angle: {mid_angle_offsetted}\n\
-# tip_x: {tip_x}\n\
-# tip_y: {tip_y}\n\
-# original_xy = ({cx}, {cy})")
 
         # Using 15px threshold to account for Draw.io's visual gaps between arrows and shapes
         if min_dist <= threshold:
@@ -216,3 +224,26 @@ def merge_attributes_into_dictionary(nodes, edges):
             del nodes[node_id]
 
     return nodes, edges
+
+
+def convert_to_vector(graph):
+    counts = Counter()
+    for node, data in graph.nodes(data=True):
+        ntype = data.get("type", "unknown")
+        in_d, out_d = graph.in_degree(node), graph.out_degree(node)
+        counts[f"node_{ntype}_{in_d}_{out_d}"] += 1
+
+    for u, v in graph.edges():
+        t_u, t_v = graph.nodes[u].get("type"), graph.nodes[v].get("type")
+        counts[f"path_{t_u}_{t_v}"] += 1
+
+    return counts
+
+
+def compute_similarity(c1, c2):
+    all_keys = set(c1.keys()).union(c2.keys())
+    v1 = np.array([c1.get(k, 0) for k in all_keys], dtype=float)
+    v2 = np.array([c2.get(k, 0) for k in all_keys], dtype=float)
+    norm1, norm2 = np.linalg.norm(v1), np.linalg.norm(v2)
+
+    return np.dot(v1, v2) / (norm1 * norm2) if norm1 and norm2 else 0.0

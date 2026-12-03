@@ -1,15 +1,19 @@
 """
     For a given file in "target_file", return the similarity scores of all
-    other xml comparisons.
+    other xml comparisons. (O(n))
 """
 
 import networkx as nx
-from xml_to_graph import parse_drawio_xml, merge_attributes_into_dictionary
-from vectoriser import convert_to_vector, compute_similarity
+from utils import (
+    parse_drawio_xml,
+    merge_attributes_into_dictionary,
+    convert_to_vector,
+    compute_similarity,
+)
 import os
 import re
 
-base_path = "data/submissions"
+base_path = "data/Lab 3 Final"
 target_file = "26-3-48.xml"
 output_log = "output.txt"
 
@@ -45,7 +49,6 @@ G1.add_edges_from(edges)
 
 target_vector = convert_to_vector(G1)
 print(target_vector.keys())
-exit()
 
 # Taking only the last attempt of each user's submissions
 pattern = re.compile(r"^(\d+)-(\d+)-.*\.xml$")

@@ -3268,3 +3268,819 @@ Similarity score: 0.14615320555386696
 ======= Processing 99-8-48.xml ==========
 dict_keys(['node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Relationship_2_1', 'node_Weak Entity_1_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
 Similarity score: 0.5254938542453882
+======= Processing 102-6-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_3_0', 'node_Subclass_0_2', 'node_Relationship_0_2', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.8115401517117781
+======= Processing 104-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_0_3', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4020362043643419
+======= Processing 105-4-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Weak Entity_3_0', 'node_Weak Entity_0_3', 'node_Unknown_0_0', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_2_2', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Weak Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.43151697133684574
+======= Processing 106-4-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Weak Entity_1_1', 'path_Entity_Entity', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5136225652508696
+======= Processing 107-4-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_3_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Relationship_2_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.47963209687927216
+======= Processing 112-6-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_0_3', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Entity_0_1', 'node_Weak Entity_1_3', 'node_Weak Entity_0_3', 'node_Entity_1_2', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.15098929349255083
+======= Processing 114-1-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_2_3', 'node_Relationship_1_1', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6657502859356828
+======= Processing 115-4-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_1_1', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Entity_Entity'])
+Similarity score: 0.5378315912186831
+======= Processing 116-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.4213504858001923
+======= Processing 117-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Weak Entity_2_0', 'node_Weak Entity_1_2', 'node_Relationship_0_2', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.7647518748636888
+======= Processing 118-6-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_3_0', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5055139511810824
+======= Processing 119-5-48.xml ==========
+dict_keys(['node_Entity_3_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Relationship_1_2', 'node_Relationship_2_0', 'node_Weak Entity_0_0', 'node_Relationship_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.4082482904638631
+======= Processing 120-7-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Subclass_0_2', 'node_Entity_1_0', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.6251301947727902
+======= Processing 122-2-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_2_0', 'node_Entity_0_2', 'node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Subclass_1_1', 'node_Relationship_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Entity_Entity', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.20848759720736487
+======= Processing 124-4-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Weak Entity_0_3', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Weak Entity_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.428845013935118
+======= Processing 125-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.253012156852495
+======= Processing 126-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_0_2', 'node_Relationship_0_2', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_3_0', 'node_Relationship_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7896025723249782
+======= Processing 129-12-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.38423663968392
+======= Processing 13-7-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Weak Entity_1_0', 'node_Relationship_2_1', 'node_Unknown_0_0', 'node_Weak Entity_1_1', 'node_Subclass_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Entity'])
+Similarity score: 0.4497503904518416
+======= Processing 130-6-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Weak Entity_2_1', 'node_Weak Entity_1_1', 'node_Relationship_1_2', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.5833333333333334
+======= Processing 131-4-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_0_3', 'node_Relationship_0_2', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5277777777777778
+======= Processing 132-5-48.xml ==========
+dict_keys(['node_Subclass_1_1', 'node_Entity_3_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Unknown_0_0', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5068968775248518
+======= Processing 134-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Relationship_0_2', 'node_Relationship_2_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.4842373546132484
+======= Processing 136-5-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.36997501323287585
+======= Processing 137-4-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Relationship_1_2', 'node_Unknown_0_0', 'node_Entity_0_0', 'node_Unknown_2_0', 'node_Relationship_1_1', 'node_Relationship_0_0', 'path_Entity_Relationship', 'path_Entity_Entity', 'path_Relationship_Entity', 'path_Relationship_Unknown'])
+Similarity score: 0.3894521534129447
+======= Processing 139-7-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Weak Entity_0_1', 'node_Subclass_2_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Relationship_3_1', 'node_Weak Entity_1_2', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5033670414105182
+======= Processing 14-7-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Unknown_0_0', 'node_Subclass_0_2', 'node_Text_0_0', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5443474098074709
+======= Processing 140-4-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_2_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Weak Entity_2_1', 'node_Relationship_0_0', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.49300664859163473
+======= Processing 141-9-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Relationship_1_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5573615359176037
+======= Processing 142-13-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_3', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Weak Entity_0_2', 'node_Relationship_1_0', 'node_Entity_0_0', 'node_Weak Entity_1_1', 'node_Relationship_0_1', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.2343002212418203
+======= Processing 143-1-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_1_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_2', 'node_Entity_0_1', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Entity_Relationship'])
+Similarity score: 0.6443833370420678
+======= Processing 144-9-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'node_Weak Entity_1_2', 'node_Entity_0_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.5832118435198044
+======= Processing 145-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_1_2', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6700703342736218
+======= Processing 146-6-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_0_3', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Weak Entity_0_3', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6481812160876687
+======= Processing 148-7-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'node_Relationship_1_1', 'node_Relationship_1_2', 'node_Subclass_0_2', 'node_Weak Entity_2_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.623778267174584
+======= Processing 149-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7423218080230882
+======= Processing 15-7-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_2', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5303300858899107
+======= Processing 150-8-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Weak Entity_2_1', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Text_0_0', 'node_Weak Entity_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Subclass_Weak Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.22554120262319588
+======= Processing 153-3-48.xml ==========
+dict_keys(['node_Relationship_0_0', 'node_Entity_0_0', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Relationship_1_0', 'node_Entity_0_3', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Unknown_0_0', 'node_Unknown_1_1', 'node_Relationship_0_1', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Entity_Entity', 'path_Relationship_Entity', 'path_Relationship_Unknown', 'path_Unknown_Entity'])
+Similarity score: 0.3505340920079871
+======= Processing 154-2-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.13097087966429025
+======= Processing 155-6-48.xml ==========
+dict_keys(['node_Entity_2_3', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Entity_2_0', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Relationship_0_3', 'node_Relationship_1_1', 'node_Unknown_0_0', 'path_Entity_Entity', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.42525863589985735
+======= Processing 157-5-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_2_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.4465942083663725
+======= Processing 158-5-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_2_1', 'node_Relationship_0_2', 'node_Entity_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_1_1', 'node_Subclass_2_1', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Subclass', 'path_Subclass_Weak Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.7201115233494089
+======= Processing 159-2-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Relationship_1_2', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.5360562674188974
+======= Processing 16-4-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Relationship_1_1', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Entity_0_3', 'node_Relationship_2_0', 'node_Entity_2_0', 'node_Relationship_2_1', 'node_Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.3996526269427267
+======= Processing 160-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_2', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Subclass_0_2', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.42797749927349343
+======= Processing 161-5-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Entity_0_0', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_3_0', 'node_Relationship_1_2', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_2', 'node_Relationship_3_1', 'node_Entity_2_1', 'node_Relationship_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Relationship'])
+Similarity score: 0.5507910552258941
+======= Processing 164-6-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_0', 'node_Relationship_2_0', 'node_Subclass_1_2', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.554256522196772
+======= Processing 165-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_2_0', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_2_2', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7603767374628302
+======= Processing 166-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Weak Entity_0_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Weak Entity_0_3', 'node_Unknown_0_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.40666285422027915
+======= Processing 167-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_3', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Relationship_1_0', 'node_Subclass_1_1', 'node_Subclass_0_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5017094066958714
+======= Processing 168-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Entity_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.49099025303098287
+======= Processing 17-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Relationship'])
+Similarity score: 0.44249232535105054
+======= Processing 170-7-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Subclass_0_2', 'node_Weak Entity_2_1', 'node_Relationship_0_2', 'node_Entity_1_0', 'node_Weak Entity_0_2', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5095246653650681
+======= Processing 171-5-48.xml ==========
+dict_keys(['node_Entity_5_0', 'node_Entity_1_0', 'node_Subclass_0_2', 'node_Entity_1_2', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_0_3', 'node_Relationship_2_0', 'path_Subclass_Entity', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.6761234037828133
+======= Processing 172-5-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_2_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_3_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.5291868854099868
+======= Processing 173-7-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Entity_2_1', 'node_Weak Entity_1_0', 'node_Weak Entity_1_1', 'node_Weak Entity_3_0', 'node_Relationship_1_1', 'node_Relationship_0_3', 'node_Subclass_1_2', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Weak Entity', 'path_Entity_Relationship', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.7003944071602767
+======= Processing 174-4-48.xml ==========
+dict_keys(['node_Entity_4_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Subclass_0_2', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'node_Relationship_1_2', 'node_Weak Entity_1_2', 'node_Weak Entity_2_0', 'node_Relationship_2_1', 'path_Entity_Entity', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.8003267306650412
+======= Processing 175-9-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Weak Entity_0_3', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.31168936309626855
+======= Processing 176-6-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Relationship_1_2', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Relationship', 'path_Weak Entity_Relationship', 'path_Weak Entity_Subclass'])
+Similarity score: 0.5222329678670935
+======= Processing 178-5-48.xml ==========
+dict_keys(['node_Unknown_0_0', 'node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Unknown_1_1', 'node_Relationship_0_1', 'node_Relationship_1_1', 'node_Unknown_1_0', 'node_Weak Entity_1_0', 'node_Weak Entity_0_2', 'node_Subclass_0_2', 'node_Entity_1_0', 'path_Entity_Relationship', 'path_Unknown_Unknown', 'path_Relationship_Entity', 'path_Relationship_Unknown', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Entity', 'path_Subclass_Entity', 'path_Subclass_Unknown'])
+Similarity score: 0.37218208385963353
+======= Processing 179-5-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Relationship_2_0', 'node_Subclass_1_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4847948449258373
+======= Processing 18-1-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5431439421372035
+======= Processing 180-2-48.xml ==========
+dict_keys(['node_Entity_1_3', 'node_Entity_1_0', 'node_Entity_1_2', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_0', 'node_Relationship_1_2', 'node_Weak Entity_3_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.6431524221892808
+======= Processing 181-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Weak Entity_0_2', 'node_Entity_0_3', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.35939764421413045
+======= Processing 182-5-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Subclass_2_0', 'node_Entity_0_2', 'node_Weak Entity_0_3', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.24407390698735512
+======= Processing 183-2-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Relationship_1_1', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Subclass_2_0', 'node_Subclass_1_1', 'node_Entity_0_1', 'node_Entity_0_3', 'node_Weak Entity_1_1', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.33333333333333337
+======= Processing 184-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5504818825631803
+======= Processing 186-2-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_2_0', 'node_Unknown_1_0', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Subclass_0_2', 'node_Entity_0_0', 'node_Unknown_0_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Unknown_Relationship', 'path_Relationship_Unknown'])
+Similarity score: 0.4530303372694664
+======= Processing 187-6-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.39861698740207074
+======= Processing 188-3-48.xml ==========
+dict_keys(['node_Entity_5_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Unknown_0_0', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.13493800966609992
+======= Processing 189-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.470437536140385
+======= Processing 19-4-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_0_1', 'node_Entity_1_2', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Entity_3_0', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.10574087040549597
+======= Processing 190-3-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_0', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Relationship_1_0', 'node_Weak Entity_0_3', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.4206876685596031
+======= Processing 191-5-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Unknown_0_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_0_3', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.1484589938661346
+======= Processing 192-2-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Unknown_0_0', 'node_Weak Entity_0_3', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.4026936331284146
+======= Processing 194-1-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Relationship_0_0', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5014858873767988
+======= Processing 195-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Unknown_0_0', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.3836821729034613
+======= Processing 197-3-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_3_0', 'node_Relationship_1_1', 'node_Subclass_1_2', 'node_Relationship_0_2', 'node_Weak Entity_2_0', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.7314282448427115
+======= Processing 198-1-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Unknown_0_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Entity_0_1', 'node_Relationship_0_2', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.27555424922739646
+======= Processing 199-9-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Subclass_2_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_1_2', 'node_Weak Entity_2_0', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Weak Entity_Entity'])
+Similarity score: 0.30929478706587094
+======= Processing 200-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_2', 'node_Subclass_1_1', 'node_Text_0_0', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.46704044859817073
+======= Processing 201-7-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Subclass_2_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Entity_0_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_3', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.26821317213929663
+======= Processing 202-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Weak Entity_3_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7818715720732433
+======= Processing 203-12-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Relationship_0_1', 'node_Entity_0_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_3_1', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.553001263609331
+======= Processing 204-3-48.xml ==========
+dict_keys(['node_Entity_1_3', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_0', 'node_Entity_0_3', 'node_Subclass_1_1', 'node_Subclass_2_0', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Weak Entity_2_0', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.4128512627953806
+======= Processing 205-4-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Subclass_1_2', 'node_Entity_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3572172541558801
+======= Processing 206-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.7364853795464743
+======= Processing 208-1-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Subclass_2_1', 'node_Entity_0_2', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass'])
+Similarity score: 0.4592793267718459
+======= Processing 209-1-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Subclass_1_2', 'node_Entity_1_1', 'node_Entity_2_1', 'node_Entity_2_0', 'node_Weak Entity_0_2', 'node_Relationship_0_2', 'node_Weak Entity_2_1', 'node_Weak Entity_1_3', 'node_Subclass_2_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Weak Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Weak Entity'])
+Similarity score: 0.5984437489312765
+======= Processing 210-1-48.xml ==========
+dict_keys(['node_Entity_1_3', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Subclass_2_1', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Entity_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4147509477069983
+======= Processing 212-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Entity_2_0', 'node_Unknown_0_0', 'node_Entity_0_3', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Weak Entity_2_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.45209721508973266
+======= Processing 214-5-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.46819109191731173
+======= Processing 215-2-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_2_1', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5272031123704807
+======= Processing 217-5-48.xml ==========
+dict_keys(['node_Entity_4_1', 'node_Entity_1_0', 'node_Entity_0_1', 'node_Weak Entity_0_2', 'node_Weak Entity_2_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Relationship_0_1', 'path_Entity_Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Entity_Relationship'])
+Similarity score: 0.5201915521577889
+======= Processing 219-3-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Unknown_0_0', 'node_Subclass_0_0', 'node_Text_2_0', 'node_Unknown_1_0', 'node_Subclass_1_0', 'node_Text_0_0', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_1', 'node_Weak Entity_3_0', 'path_Entity_Text', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Entity_Unknown', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.2822672434909292
+======= Processing 22-3-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Unknown_0_0', 'node_Weak Entity_2_2', 'node_Weak Entity_2_1', 'node_Weak Entity_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.2043353446109627
+======= Processing 220-5-48.xml ==========
+dict_keys(['node_Weak Entity_3_0', 'node_Entity_1_2', 'node_Entity_1_0', 'node_Relationship_0_2', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7570332986102252
+======= Processing 221-5-48.xml ==========
+dict_keys(['node_Entity_0_0', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_0_3', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'node_Entity_2_0', 'node_Entity_1_1', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Subclass', 'path_Entity_Relationship'])
+Similarity score: 0.5051814855409226
+======= Processing 222-5-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Subclass_2_0', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Weak Entity_2_1', 'node_Unknown_0_0', 'node_Weak Entity_0_2', 'node_Relationship_1_1', 'node_Relationship_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5273207085158231
+======= Processing 224-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_0_3', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_0_3', 'node_Relationship_2_0', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Weak Entity_2_3', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.2828494390573155
+======= Processing 227-8-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Entity_1_2', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.45297444885881244
+======= Processing 228-1-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_1', 'node_Entity_1_0', 'node_Entity_3_0', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_3_0', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.7705156039303671
+======= Processing 229-8-48.xml ==========
+dict_keys(['node_Weak Entity_3_0', 'node_Entity_1_2', 'node_Entity_1_0', 'node_Relationship_0_2', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7570332986102252
+======= Processing 23-8-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Weak Entity_1_2', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'node_Unknown_0_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.39813878579412887
+======= Processing 230-9-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Entity_2_1', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5422176684690384
+======= Processing 231-7-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_0_3', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Relationship_3_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.18843366572035794
+======= Processing 233-10-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Relationship_0_2', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Subclass_0_2', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.6737215368532152
+======= Processing 234-5-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Weak Entity_1_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7666666666666667
+======= Processing 236-2-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Relationship_0_2', 'node_Subclass_1_2', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.5704826469319206
+======= Processing 237-4-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_3_0', 'node_Entity_5_0', 'node_Relationship_0_2', 'node_Weak Entity_4_1', 'node_Relationship_1_1', 'node_Subclass_0_2', 'node_Weak Entity_1_0', 'node_Weak Entity_2_1', 'node_Weak Entity_1_1', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.7806382557688104
+======= Processing 239-5-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5452752542346466
+======= Processing 24-4-48.xml ==========
+dict_keys(['node_Relationship_2_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_3_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Entity_2_1', 'node_Text_0_0', 'node_Weak Entity_0_1', 'node_Weak Entity_0_3', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.49573006699183375
+======= Processing 241-2-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.47963209687927216
+======= Processing 243-2-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_2_0', 'node_Entity_0_3', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.47628967220784024
+======= Processing 245-5-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Unknown_0_0', 'node_Subclass_0_2', 'node_Entity_2_1', 'node_Relationship_2_0', 'node_Entity_0_1', 'node_Weak Entity_2_1', 'node_Weak Entity_0_2', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.6826561487862892
+======= Processing 246-5-48.xml ==========
+dict_keys(['node_Entity_4_1', 'node_Entity_0_1', 'node_Entity_1_0', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Entity_1_2', 'node_Entity_1_1', 'node_Weak Entity_0_2', 'node_Relationship_0_0', 'node_Weak Entity_2_1', 'path_Entity_Subclass', 'path_Entity_Entity', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity'])
+Similarity score: 0.46584749531245623
+======= Processing 247-2-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Relationship_3_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.4
+======= Processing 248-3-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Subclass_1_2', 'node_Relationship_1_1', 'node_Entity_0_0', 'node_Entity_1_2', 'node_Relationship_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.43691379602659725
+======= Processing 25-4-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.28470336386862494
+======= Processing 250-7-48.xml ==========
+dict_keys(['node_Entity_0_0', 'node_Entity_2_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_2_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.4953712024382607
+======= Processing 251-3-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Subclass_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Weak Entity_0_2', 'path_Subclass_Entity', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4246038878042234
+======= Processing 252-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6771863474748655
+======= Processing 253-4-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Entity_2_2', 'node_Entity_0_0', 'node_Subclass_1_1', 'node_Entity_1_2', 'node_Entity_0_1', 'node_Subclass_0_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.11037578675684022
+======= Processing 254-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_2_1', 'node_Relationship_0_2', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7879092800517908
+======= Processing 257-8-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Weak Entity_0_2', 'node_Weak Entity_0_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.48666426339228763
+======= Processing 258-2-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Subclass_2_1', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5806040508210284
+======= Processing 261-6-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Unknown_0_0', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_1_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.10140402531267878
+======= Processing 262-10-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_0', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Weak Entity_0_1', 'node_Weak Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.4666666666666667
+======= Processing 264-3-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Relationship_0_2', 'node_Entity_2_0', 'node_Subclass_2_1', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_2', 'node_Relationship_2_0', 'node_Relationship_1_2', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Relationship'])
+Similarity score: 0.5439926748615558
+======= Processing 268-2-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_3_1', 'node_Relationship_2_0', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Subclass_0_0', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Entity_3_0', 'node_Entity_2_1', 'node_Weak Entity_0_0', 'node_Relationship_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Entity_Entity', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.4321694436393718
+======= Processing 269-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.41038386714747743
+======= Processing 27-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_0', 'node_Relationship_1_0', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_2_0', 'node_Weak Entity_4_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Weak Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.720576692122892
+======= Processing 270-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Subclass_0_2', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4642857142857143
+======= Processing 271-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_3_0', 'node_Relationship_1_1', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.57282196186948
+======= Processing 273-4-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Relationship_2_1', 'node_Entity_2_0', 'node_Entity_0_1', 'node_Unknown_0_0', 'node_Weak Entity_2_1', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.35905311851339133
+======= Processing 274-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.6149186938124422
+======= Processing 276-2-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Subclass_2_0', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_0_2', 'node_Entity_1_0', 'path_Entity_Subclass', 'path_Weak Entity_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.12009611535381537
+======= Processing 277-7-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Subclass_2_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_4', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_0_0', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity', 'path_Weak Entity_Weak Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5826952292225587
+======= Processing 278-1-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'node_Weak Entity_3_0', 'node_Weak Entity_2_0', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.7527077855427474
+======= Processing 279-5-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_2', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Entity_1_0', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.50709255283711
+======= Processing 280-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Entity_2_2', 'node_Entity_0_3', 'node_Relationship_2_0', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Unknown_0_0', 'node_Weak Entity_1_1', 'node_Weak Entity_4_0', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5773502691896257
+======= Processing 281-4-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_3_0', 'node_Subclass_0_2', 'node_Weak Entity_1_0', 'node_Weak Entity_1_1', 'node_Weak Entity_0_0', 'node_Relationship_0_2', 'node_Unknown_0_0', 'path_Subclass_Entity', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.6293597937587052
+======= Processing 282-3-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'node_Weak Entity_0_3', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_0_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.40555355282690636
+======= Processing 283-5-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Entity_1_1', 'node_Relationship_0_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.5860852625338311
+======= Processing 284-2-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Unknown_0_0', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.2749633406650374
+======= Processing 285-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Entity_0_3', 'node_Weak Entity_4_0', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Entity_Weak Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.4861111111111111
+======= Processing 286-2-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Entity_2_1', 'node_Relationship_0_3', 'node_Relationship_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.5
+======= Processing 287-5-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_2', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_0_2', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Relationship_0_0', 'node_Relationship_0_1', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5230681221568244
+======= Processing 288-1-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.7772815877574013
+======= Processing 292-4-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Subclass_0_3', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_4_0', 'path_Entity_Weak Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.36661778755338326
+======= Processing 293-3-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Entity_3_0', 'node_Entity_1_2', 'node_Entity_1_1', 'node_Relationship_0_2', 'node_Subclass_1_1', 'node_Entity_0_0', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Subclass', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5320353317242179
+======= Processing 294-2-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.17770466332772772
+======= Processing 295-3-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Unknown_0_0', 'node_Relationship_2_0', 'node_Relationship_0_2', 'node_Subclass_2_1', 'node_Weak Entity_1_1', 'node_Weak Entity_0_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Subclass', 'path_Weak Entity_Relationship'])
+Similarity score: 0.11721791020192998
+======= Processing 296-4-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Subclass_1_2', 'node_Weak Entity_1_2', 'node_Relationship_0_2', 'node_Relationship_0_0', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6138245895861673
+======= Processing 297-1-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass'])
+Similarity score: 0.578351744823806
+======= Processing 299-3-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Unknown_0_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_3', 'node_Weak Entity_0_3', 'node_Entity_0_2', 'node_Subclass_1_2', 'node_Weak Entity_0_2', 'node_Relationship_3_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.0844311048752852
+======= Processing 300-2-48.xml ==========
+dict_keys(['node_Entity_0_0', 'node_Entity_1_0', 'node_Entity_0_1', 'node_Weak Entity_0_1', 'node_Weak Entity_1_0', 'node_Relationship_1_1', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Weak Entity_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.4364357804719848
+======= Processing 303-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_3', 'node_Unknown_0_0', 'node_Relationship_2_0', 'node_Relationship_1_1', 'node_Subclass_0_2', 'node_Weak Entity_0_3', 'node_Weak Entity_2_2', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.2751976610012249
+======= Processing 306-1-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_3', 'node_Entity_0_2', 'node_Weak Entity_2_0', 'node_Weak Entity_3_0', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5124322448437019
+======= Processing 307-3-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_0', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_3', 'node_Relationship_0_2', 'node_Weak Entity_1_2', 'node_Relationship_3_0', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Weak Entity_Weak Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4282930764670304
+======= Processing 308-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Weak Entity_2_0', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Subclass_0_2', 'node_Weak Entity_0_2', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Entity'])
+Similarity score: 0.5780059766913394
+======= Processing 309-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.32546463716807755
+======= Processing 310-2-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Subclass_2_0', 'node_Subclass_1_1', 'node_Unknown_0_0', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Text_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.30905754998184354
+======= Processing 311-11-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_2_0', 'node_Subclass_2_0', 'node_Entity_0_2', 'node_Weak Entity_2_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_0_1', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Unknown_0_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Weak Entity_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.31879912622666157
+======= Processing 312-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Subclass_0_2', 'node_Weak Entity_4_0', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7077760731311633
+======= Processing 314-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.45176266575807206
+======= Processing 315-3-48.xml ==========
+dict_keys(['node_Entity_0_0', 'node_Subclass_1_1', 'node_Entity_2_0', 'node_Entity_1_2', 'node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_0_2', 'node_Relationship_1_1', 'node_Relationship_1_2', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.5486726407127174
+======= Processing 317-6-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Subclass_2_1', 'node_Entity_0_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity', 'path_Weak Entity_Weak Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5419402061038375
+======= Processing 318-5-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_2_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_2_2', 'node_Weak Entity_1_2', 'node_Relationship_0_2', 'node_Relationship_2_0', 'node_Relationship_2_2', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Relationship', 'path_Subclass_Entity'])
+Similarity score: 0.5838621941249451
+======= Processing 319-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_2', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_1_2', 'node_Relationship_2_0', 'node_Relationship_3_0', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Subclass_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.45462060465831744
+======= Processing 32-1-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Text_0_0', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Relationship_0_2', 'node_Weak Entity_3_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5568998626725218
+======= Processing 320-3-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_0_2', 'node_Subclass_1_2', 'node_Relationship_1_1', 'node_Entity_2_1', 'node_Entity_2_0', 'node_Relationship_1_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5734146386569556
+======= Processing 321-5-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Subclass_2_1', 'node_Entity_0_2', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity'])
+Similarity score: 0.46193488543715594
+======= Processing 322-3-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_2_1', 'node_Relationship_2_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Weak Entity_0_3', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Relationship_2_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.41286141192238524
+======= Processing 323-5-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_0_3', 'node_Unknown_0_0', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.3818813079129867
+======= Processing 324-5-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_1_0', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5601228648808905
+======= Processing 325-5-48.xml ==========
+dict_keys(['node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Subclass_0_1', 'node_Entity_1_1', 'node_Subclass_0_2', 'node_Entity_3_0', 'node_Text_0_1', 'node_Text_0_0', 'node_Entity_1_2', 'node_Relationship_2_1', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Text_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6105686838080208
+======= Processing 326-7-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_2_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_2_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4702039251921977
+======= Processing 328-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Subclass_1_1', 'node_Subclass_2_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7076731463403724
+======= Processing 329-8-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Entity_2_1', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Subclass_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Subclass'])
+Similarity score: 0.4603684421896256
+======= Processing 330-5-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Unknown_0_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4296048500638279
+======= Processing 331-3-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Relationship_0_2', 'node_Entity_1_2', 'node_Subclass_2_0', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_0', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Entity_Relationship', 'path_Weak Entity_Relationship'])
+Similarity score: 0.50602431370499
+======= Processing 332-6-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_2_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Entity_0_1', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Weak Entity_Entity'])
+Similarity score: 0.4811252243246881
+======= Processing 333-4-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Entity_0_1', 'node_Subclass_3_0', 'node_Unknown_0_0', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'node_Relationship_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5445811486371709
+======= Processing 335-3-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_2_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5033670414105182
+======= Processing 336-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3685828175772355
+======= Processing 338-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.36711802056782916
+======= Processing 339-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.36711802056782916
+======= Processing 34-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Unknown_0_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Weak Entity_4_0', 'node_Entity_1_1', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.15369196662383905
+======= Processing 341-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Weak Entity_3_0', 'node_Weak Entity_1_1', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.7569125885243729
+======= Processing 342-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.36997501323287585
+======= Processing 343-6-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_2', 'node_Subclass_1_1', 'node_Weak Entity_0_3', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.48318963381080754
+======= Processing 346-1-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Subclass_2_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Relationship_3_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass'])
+Similarity score: 0.3939835081508307
+======= Processing 35-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Subclass_0_1', 'node_Text_0_1', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_1_2', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Text_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6633296809763305
+======= Processing 350-7-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Weak Entity_0_3', 'node_Relationship_1_1', 'node_Relationship_3_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.3511301037034221
+======= Processing 351-10-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Subclass_2_0', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Relationship_1_2', 'node_Weak Entity_3_1', 'node_Relationship_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.5277777777777778
+======= Processing 352-5-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Unknown_0_0', 'node_Entity_0_0', 'node_Entity_2_0', 'node_Entity_0_1', 'node_Weak Entity_0_2', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Relationship_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.1223980122724209
+======= Processing 353-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Entity_1_2', 'node_Weak Entity_0_1', 'node_Weak Entity_1_0', 'node_Weak Entity_2_1', 'node_Weak Entity_3_0', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity'])
+Similarity score: 0.29977188673990424
+======= Processing 355-3-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Relationship_1_0', 'node_Relationship_1_1', 'node_Subclass_1_2', 'node_Weak Entity_1_1', 'node_Relationship_0_0', 'node_Weak Entity_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Entity_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Weak Entity_Entity'])
+Similarity score: 0.5154835307167938
+======= Processing 359-11-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_2_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Relationship_0_2', 'node_Weak Entity_2_1', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.6887971985686453
+======= Processing 36-1-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_3_2', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Entity_2_2', 'node_Entity_2_3', 'node_Entity_2_0', 'node_Entity_0_3', 'path_Entity_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass'])
+Similarity score: 0.031357362279453245
+======= Processing 360-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Subclass_0_2', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Unknown_0_0', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.4562688518919658
+======= Processing 362-2-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Unknown_1_0', 'node_Unknown_2_1', 'node_Weak Entity_2_2', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Relationship_1_2', 'node_Relationship_0_2', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Subclass_2_0', 'node_Unknown_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Unknown_Unknown', 'path_Weak Entity_Unknown', 'path_Relationship_Unknown', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Unknown_Relationship', 'path_Unknown_Entity'])
+Similarity score: 0.6085989058527203
+======= Processing 363-5-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Relationship_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Entity_2_1', 'node_Subclass_1_1', 'node_Weak Entity_0_2', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_0_3', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5055139511810824
+======= Processing 364-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_3', 'node_Entity_1_1', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_0_3', 'node_Weak Entity_1_3', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.405953453339206
+======= Processing 365-2-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Weak Entity_3_0', 'node_Unknown_0_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4097562925669912
+======= Processing 366-7-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_1_0', 'node_Subclass_1_1', 'node_Weak Entity_0_2', 'node_Relationship_1_0', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4883122411782122
+======= Processing 367-6-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.3872983346207417
+======= Processing 368-2-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Relationship_0_2', 'node_Entity_1_1', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Unknown_0_0', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6134449648657114
+======= Processing 369-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Relationship_1_1', 'node_Entity_1_0', 'node_Entity_0_3', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Weak Entity_3_0', 'node_Relationship_0_2', 'node_Weak Entity_2_0', 'node_Unknown_0_0', 'node_Relationship_2_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5190148908041626
+======= Processing 370-7-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Subclass_0_2', 'node_Weak Entity_2_1', 'node_Weak Entity_1_1', 'node_Unknown_0_0', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Relationship_1_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Subclass_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5668262951995643
+======= Processing 371-7-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_0_3', 'node_Subclass_1_1', 'node_Entity_1_0', 'node_Weak Entity_0_1', 'node_Entity_0_0', 'node_Relationship_0_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_3_0', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Entity', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4210206685678799
+======= Processing 373-3-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Relationship_0_1', 'node_Entity_0_2', 'node_Unknown_0_0', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Entity_0_0', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4403524229639896
+======= Processing 374-4-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Weak Entity_2_1', 'node_Entity_1_0', 'node_Subclass_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6076436202502
+======= Processing 375-4-48.xml ==========
+dict_keys(['node_Entity_1_0', 'node_Entity_3_0', 'node_Entity_2_0', 'node_Entity_1_2', 'node_Entity_2_1', 'node_Relationship_0_2', 'node_Relationship_1_1', 'node_Subclass_0_3', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.6527912098338668
+======= Processing 377-6-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Unknown_0_0', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Subclass_2_1', 'node_Relationship_2_0', 'node_Relationship_1_0', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.16367731985732747
+======= Processing 378-7-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Unknown_0_0', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_3', 'node_Weak Entity_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.20267013597672548
+======= Processing 38-7-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_2_0', 'node_Entity_0_0', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Relationship_0_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.5266881072502404
+======= Processing 382-4-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_1', 'node_Subclass_0_3', 'node_Relationship_0_2', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_0', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.7222222222222222
+======= Processing 383-5-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_2_0', 'node_Subclass_0_2', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5402078257018265
+======= Processing 385-4-48.xml ==========
+dict_keys(['node_Entity_0_2', 'node_Subclass_1_2', 'node_Entity_1_1', 'node_Relationship_2_0', 'node_Unknown_0_0', 'node_Entity_0_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.338886042793149
+======= Processing 386-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Weak Entity_3_0', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Entity', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.7258540039758129
+======= Processing 387-1-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Relationship_3_0', 'node_Subclass_1_1', 'node_Relationship_0_2', 'node_Text_0_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.49009802940980346
+======= Processing 39-6-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Weak Entity_0_2', 'node_Weak Entity_1_2', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.37587278858795165
+======= Processing 393-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Relationship_0_2', 'node_Subclass_0_2', 'node_Relationship_0_1', 'node_Weak Entity_0_2', 'node_Relationship_1_1', 'node_Relationship_0_0', 'node_Weak Entity_0_3', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.57282196186948
+======= Processing 394-5-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Relationship_0_0', 'node_Subclass_1_2', 'node_Entity_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5036554011451931
+======= Processing 40-4-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_0_3', 'node_Weak Entity_2_2', 'node_Relationship_1_1', 'node_Subclass_2_0', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3744654309470488
+======= Processing 41-4-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_0', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_2', 'node_Relationship_1_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Relationship'])
+Similarity score: 0.43082021842766455
+======= Processing 42-6-48.xml ==========
+dict_keys(['node_Entity_2_3', 'node_Entity_0_3', 'node_Entity_1_0', 'node_Relationship_2_0', 'node_Entity_2_0', 'node_Relationship_1_1', 'node_Relationship_2_1', 'node_Subclass_0_2', 'node_Subclass_1_1', 'node_Entity_0_1', 'node_Weak Entity_1_0', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Relationship_Weak Entity'])
+Similarity score: 0.48337753997661725
+======= Processing 44-4-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Relationship_1_0', 'node_Subclass_1_2', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.4118263456447829
+======= Processing 45-1-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_2_0', 'node_Subclass_1_1', 'node_Entity_2_1', 'node_Entity_2_0', 'node_Relationship_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.4282429436422073
+======= Processing 46-6-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Relationship_1_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.46047009705340675
+======= Processing 48-4-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_2_1', 'node_Relationship_0_2', 'node_Subclass_1_1', 'node_Entity_0_0', 'node_Relationship_0_0', 'node_Relationship_1_1', 'node_Relationship_0_1', 'node_Relationship_1_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5408617628755804
+======= Processing 51-4-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_2', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Text_0_0', 'node_Subclass_2_0', 'node_Text_1_0', 'node_Text_0_1', 'node_Relationship_1_2', 'node_Weak Entity_1_1', 'node_Weak Entity_0_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Text_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Text'])
+Similarity score: 0.3016683408625902
+======= Processing 54-6-48.xml ==========
+dict_keys(['node_Entity_4_0', 'node_Entity_0_1', 'node_Entity_1_2', 'node_Relationship_1_1', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_3', 'node_Weak Entity_0_3', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.2987825378805451
+======= Processing 55-5-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_0_3', 'node_Unknown_0_0', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3396831102433787
+======= Processing 56-2-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Entity_2_0', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Relationship_2_2', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.5020790110464023
+======= Processing 58-2-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_1_1', 'node_Relationship_3_0', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4956572410738401
+======= Processing 59-3-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Subclass_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Relationship_2_1', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.600099198148979
+======= Processing 60-7-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Unknown_0_0', 'node_Entity_2_0', 'node_Entity_0_2', 'node_Subclass_2_0', 'node_Subclass_1_1', 'node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Relationship_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.5548765995358501
+======= Processing 61-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Relationship_0_0', 'node_Subclass_1_1', 'node_Weak Entity_0_3', 'node_Relationship_1_1', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'path_Entity_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.5
+======= Processing 62-5-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_1_2', 'node_Subclass_0_2', 'node_Weak Entity_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_3_0', 'node_Entity_2_1', 'path_Entity_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Entity'])
+Similarity score: 0.37826720791800156
+======= Processing 63-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Subclass_1_1', 'node_Relationship_2_1', 'node_Weak Entity_2_2', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Weak Entity_Weak Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.420236644296166
+======= Processing 64-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Weak Entity_0_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'node_Weak Entity_0_3', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3392002626499841
+======= Processing 65-4-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Subclass_1_1', 'node_Entity_3_0', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Entity_2_1', 'node_Relationship_0_3', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Entity', 'path_Entity_Relationship'])
+Similarity score: 0.5358950870308455
+======= Processing 66-7-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_1_2', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Subclass_2_1', 'node_Weak Entity_0_1', 'node_Relationship_3_1', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.46980923864981705
+======= Processing 68-6-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Relationship_0_2', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Entity_3_0', 'node_Subclass_2_1', 'node_Weak Entity_2_0', 'node_Weak Entity_3_0', 'path_Relationship_Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.718593048249319
+======= Processing 69-4-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_1_0', 'node_Entity_1_2', 'node_Relationship_2_0', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_0_1', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.47639306734033093
+======= Processing 71-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Unknown_0_0', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.3128605927015247
+======= Processing 72-10-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Relationship_2_0', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Weak Entity_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3662948371965041
+======= Processing 75-7-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Subclass_1_1', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Relationship_2_0', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Entity'])
+Similarity score: 0.4875178059426251
+======= Processing 76-1-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Subclass_2_0', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Weak Entity_1_1', 'node_Relationship_2_0', 'node_Weak Entity_2_0', 'node_Unknown_0_0', 'node_Text_0_0', 'node_Relationship_2_1', 'node_Relationship_0_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Relationship'])
+Similarity score: 0.4729837698404022
+======= Processing 77-4-48.xml ==========
+dict_keys(['node_Entity_1_3', 'node_Entity_0_1', 'node_Entity_1_0', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_1_0', 'node_Weak Entity_2_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.49300664859163473
+======= Processing 78-7-48.xml ==========
+dict_keys(['node_Entity_0_1', 'node_Entity_0_2', 'node_Weak Entity_1_2', 'node_Relationship_1_1', 'node_Relationship_2_0', 'node_Unknown_0_0', 'node_Entity_2_1', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity'])
+Similarity score: 0.3128605927015247
+======= Processing 79-7-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Weak Entity_0_2', 'node_Unknown_0_0', 'node_Weak Entity_0_3', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.19733948912819183
+======= Processing 8-18-48.xml ==========
+dict_keys(['node_Entity_0_0', 'node_Weak Entity_0_0'])
+Similarity score: 0.0
+======= Processing 80-6-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Relationship_2_0', 'node_Entity_0_3', 'node_Weak Entity_0_4', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Weak Entity_0_3', 'node_Weak Entity_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Subclass_Entity'])
+Similarity score: 0.2062842492517587
+======= Processing 81-7-48.xml ==========
+dict_keys(['node_Entity_1_2', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_1_1', 'node_Entity_0_2', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Relationship_0_0', 'node_Weak Entity_1_1', 'node_Weak Entity_1_2', 'node_Weak Entity_0_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Weak Entity', 'path_Relationship_Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.38885688552390957
+======= Processing 82-4-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Entity_0_3', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'node_Weak Entity_0_2', 'node_Weak Entity_2_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3350752887065777
+======= Processing 84-3-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_2_0', 'node_Entity_1_0', 'node_Entity_1_1', 'node_Relationship_1_1', 'node_Relationship_1_2', 'node_Relationship_0_2', 'node_Subclass_0_2', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.6771704236074519
+======= Processing 85-4-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_2_1', 'node_Relationship_2_0', 'node_Relationship_0_2', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_0_1', 'node_Subclass_1_1', 'node_Subclass_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Subclass_Entity'])
+Similarity score: 0.5962847939999439
+======= Processing 86-4-48.xml ==========
+dict_keys(['node_Entity_1_1', 'node_Entity_0_1', 'node_Entity_0_2', 'node_Weak Entity_0_2', 'node_Weak Entity_2_1', 'node_Weak Entity_2_0', 'node_Relationship_2_0', 'node_Subclass_2_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.41816669879145335
+======= Processing 87-6-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_2', 'node_Entity_1_1', 'node_Weak Entity_0_2', 'node_Entity_1_0', 'node_Relationship_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Subclass_1_1', 'node_Weak Entity_1_1', 'node_Relationship_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.4769795275449143
+======= Processing 88-1-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Entity_2_3', 'node_Entity_1_0', 'node_Entity_0_1', 'node_Entity_0_3', 'node_Subclass_1_1', 'node_Entity_0_0', 'node_Relationship_1_1', 'path_Entity_Entity', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Entity'])
+Similarity score: 0.23346480238675887
+======= Processing 89-6-48.xml ==========
+dict_keys(['node_Entity_0_3', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Entity_2_0', 'node_Subclass_1_1', 'node_Entity_1_1', 'node_Unknown_0_0', 'node_Weak Entity_3_0', 'node_Relationship_1_1', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.4666007768824194
+======= Processing 90-5-48.xml ==========
+dict_keys(['node_Entity_0_0', 'node_Entity_1_0', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Entity_2_1', 'node_Relationship_0_1', 'node_Subclass_2_1', 'node_Weak Entity_1_1', 'node_Entity_0_2', 'node_Entity_0_1', 'path_Relationship_Entity', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity'])
+Similarity score: 0.4272046005593395
+======= Processing 95-3-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_0_1', 'node_Relationship_2_0', 'node_Unknown_0_0', 'node_Subclass_1_1', 'node_Entity_0_2', 'node_Weak Entity_1_1', 'node_Weak Entity_2_0', 'node_Relationship_1_1', 'node_Entity_1_1', 'node_Weak Entity_1_2', 'node_Relationship_0_2', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Entity_Subclass', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.4666007768824194
+======= Processing 96-2-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_0', 'node_Entity_0_2', 'node_Entity_1_2', 'node_Relationship_2_0', 'node_Relationship_1_1', 'node_Weak Entity_1_2', 'node_Subclass_1_1', 'path_Entity_Relationship', 'path_Entity_Subclass', 'path_Relationship_Entity', 'path_Weak Entity_Relationship', 'path_Subclass_Entity', 'path_Relationship_Weak Entity'])
+Similarity score: 0.3227486121839514
+======= Processing 97-5-48.xml ==========
+dict_keys(['node_Entity_3_0', 'node_Entity_2_0', 'node_Entity_1_1', 'node_Entity_0_1', 'node_Subclass_0_2', 'node_Entity_1_0', 'node_Weak Entity_2_1', 'node_Relationship_1_1', 'node_Relationship_0_2', 'node_Relationship_2_0', 'node_Unknown_0_0', 'path_Entity_Relationship', 'path_Subclass_Entity', 'path_Weak Entity_Relationship', 'path_Relationship_Weak Entity', 'path_Relationship_Entity'])
+Similarity score: 0.7833333333333333
+======= Processing 98-8-48.xml ==========
+dict_keys(['node_Entity_2_0', 'node_Entity_0_2', 'node_Subclass_2_1', 'node_Entity_0_1', 'node_Entity_0_0', 'node_Relationship_0_0', 'node_Weak Entity_1_0', 'node_Weak Entity_1_1', 'node_Weak Entity_2_0', 'path_Entity_Weak Entity', 'path_Entity_Subclass', 'path_Subclass_Entity', 'path_Entity_Entity', 'path_Weak Entity_Weak Entity'])
+Similarity score: 0.14615320555386696
+======= Processing 99-8-48.xml ==========
+dict_keys(['node_Entity_2_1', 'node_Entity_1_1', 'node_Entity_2_0', 'node_Entity_0_2', 'node_Entity_0_1', 'node_Relationship_1_1', 'node_Subclass_1_1', 'node_Relationship_2_1', 'node_Weak Entity_1_2', 'path_Entity_Subclass', 'path_Entity_Relationship', 'path_Relationship_Entity', 'path_Relationship_Weak Entity', 'path_Subclass_Entity', 'path_Weak Entity_Relationship'])
+Similarity score: 0.5254938542453882
