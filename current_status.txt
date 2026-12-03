@@ -1,0 +1,34 @@
+10 Nov 2026
+
+Have:
+- data folder
+-- full_data_final
+--- Has the last attempt of each student for Lab 3 Assignment
+--- Has png and drawio file
+--- Has plagiarisms.txt file, which specifies pairs of plagiarisms
+
+- phash, vit folders
+-- initiate.py to create index file 
+-- generate_report.py to create graphs and accuracy metrics
+
+- sift folder
+-- experimental 
+
+- main folder ["main method"]
+-- Has the scripts to convert .xml graph to adjacency list graph, which converts into a vector
+-- Has the scripts to compare vectors and find similarity using dot product
+
+
+To Do:
+- Curate dataset with stricter plagiarisms (make fake plagiarisms if needed)
+- Using the "main method", check how attributes affect accuracy
+- Using the "main method", check how cropping a graph affects the similarity score
+- Experiment VIT using different GPU models
+-- Use CUDA
+- Improve .xml to graph conversion
+- Experiment with Greedy String Tiling method. Requires:
+-- Find a way to traverse the graph
+-- Find a way to tokenise each node
+-- Find a way to implement GST
+
+##############################

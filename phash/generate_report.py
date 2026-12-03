@@ -70,7 +70,7 @@ def evaluate_threshold(data_path: str, index_file: str, gt_file: str, thresholds
     return results
 
 
-results = evaluate_threshold("data/full_data_final", "phash/faiss_index", "data/full_data_final/plagiarisms.txt", [x for x in range(60, 121, 10)])
+results = evaluate_threshold("data/full_data_final", "phash/faiss_index", "data/full_data_final/plagiarisms.txt", [x for x in range(20, 121, 10)])
 
 keys = sorted(results.keys())
 

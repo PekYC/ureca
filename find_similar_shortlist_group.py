@@ -5,7 +5,7 @@ import os
 import re
 from itertools import combinations
 
-base_path = "data/submissions"
+base_path = "data/submissions_1e"
 threshold = 0.95
 passed = []
 
