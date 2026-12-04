@@ -8,7 +8,7 @@ import networkx as nx
 import matplotlib.pyplot as plt
 from utils import parse_drawio_xml, merge_attributes_into_dictionary
 
-nodes, edges = parse_drawio_xml("data/experiments/data.xml")
+nodes, edges = parse_drawio_xml("data/Lab 3 Final/78-7-48.xml")
 print(f"Extracted {len(nodes)} nodes and {len(edges)} connections.")
 
 print("Merging attributes...")
@@ -55,6 +55,16 @@ G.add_edges_from(edges)
 
 pos = {node_id: (data["centroid"][0], data["centroid"][1]) for node_id, data in G.nodes(data=True)}
 
+type_colors = {
+    "Entity": "lightblue",
+    "Relationship": "lightgreen",
+    "Attribute": "lightyellow",
+}
+node_colors = [
+    type_colors.get(data.get("type"), "lightgray")
+    for _, data in G.nodes(data=True)
+]
+
 # 3. Draw the graph using those fixed positions
 plt.figure(figsize=(12, 8))
 nx.draw(
@@ -62,7 +72,7 @@ nx.draw(
     pos=pos,                 # Forces nodes into their original Draw.io positions
     with_labels=True, 
     labels={node_id: data.get("label", node_id) for node_id, data in G.nodes(data=True)},
-    node_color="lightblue", 
+    node_color=node_colors, 
     node_size=800, 
     font_size=8,
     arrows=False,           

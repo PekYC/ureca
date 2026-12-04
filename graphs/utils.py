@@ -12,6 +12,7 @@ compute_similarity: dot product
 
 import math
 import re
+import copy
 import xml.etree.ElementTree as ET
 from collections import Counter
 
@@ -38,6 +39,8 @@ def parse_drawio_xml(file_path):
 
     def get_shape_type(style):
         if "rhombus" in style:
+            if "double=1" in style:
+                return "Weak Relationship"
             return "Relationship"
         elif "ellipse" in style:
             return "Attribute"
@@ -52,6 +55,27 @@ def parse_drawio_xml(file_path):
         elif "whiteSpace=wrap" in style or "rounded=0" in style:
             return "Entity"
         return "Unknown"
+
+    def get_edge_cardinality(style):
+        start_match = re.search(r'startArrow=([^;]+)', style)
+        end_match = re.search(r'endArrow=([^;]+)', style)
+
+        start_arrow = start_match.group(1) if start_match else "none"
+        # In Draw.io, omitting endArrow defaults to a classic pointed arrow
+        end_arrow = end_match.group(1) if end_match else "classic"
+
+        arrows = {start_arrow.lower(), end_arrow.lower()}
+
+        # Curved arrow (referential integrity / exact 1)
+        if "halfcircle" in arrows:
+            return "=1"
+
+        # Straight / pointed arrow (0..1)
+        non_pointed = {"none", "erdpad", "halfcircle"}
+        if any(a not in non_pointed for a in arrows):
+            return "01"
+
+        return "m"
 
     def findIntended(nodes, point_x, point_y, threshold=15.0):
         closest_node = None
@@ -160,7 +184,7 @@ def parse_drawio_xml(file_path):
     for cell in root.findall(".//mxCell[@edge='1']"):
         src = cell.get("source")
         tgt = cell.get("target")
-        cardinality = "m"
+        cardinality = get_edge_cardinality(cell.get("style", ""))
 
         if src is None:
             src_point_tag = cell.find("./mxGeometry/mxPoint[@as='sourcePoint']")
@@ -187,13 +211,13 @@ def parse_drawio_xml(file_path):
             node_id = findIntendedNode(nodes, referential_constraints[src])
             # print(f"Found intended node for {src}, it is {nodes[node_id]['label']}")
             src = node_id
-            cardinality = "1"
+            cardinality = "=1"
         elif tgt in referential_constraints:
             # print(f"Problem with ref con {tgt}. Looking for nearest node...")
             node_id = findIntendedNode(nodes, referential_constraints[tgt])
             # print(f"Found intended node for {tgt}, it is {nodes[node_id]['label']}")
             tgt = node_id
-            cardinality = "1"
+            cardinality = "=1"
 
         if src and tgt:
             if src in nodes and tgt in nodes:
@@ -205,25 +229,27 @@ def parse_drawio_xml(file_path):
 
 
 def merge_attributes_into_dictionary(nodes, edges):
-    nodes_copy = nodes.copy()
+    nodes_copy = copy.deepcopy(nodes)
+    edges_copy = list(edges)
 
-    for node_id, node_data in nodes_copy.items():
+    for node_id, node_data in nodes.items():
         if node_data.get("type") == "Attribute":
-            connected_edges = [edge for edge in edges if edge[0] == node_id or edge[1] == node_id]
+            connected_edges = [edge for edge in edges_copy if edge[0] == node_id or edge[1] == node_id]
 
             if connected_edges:
                 connected_edge = connected_edges[0]
                 target_node_id = connected_edge[0] if connected_edge[1] == node_id else connected_edge[1]
 
-                if target_node_id in nodes:
-                    if "attributes" not in nodes[target_node_id]:
-                        nodes[target_node_id]["attributes"] = []
+                if target_node_id in nodes_copy:
+                    if "attributes" not in nodes_copy[target_node_id]:
+                        nodes_copy[target_node_id]["attributes"] = []
+                    nodes_copy[target_node_id]["attributes"].append(node_data)
 
-                    edges = [edge for edge in edges if edge not in connected_edges]
+                edges_copy = [edge for edge in edges_copy if edge not in connected_edges]
 
-            del nodes[node_id]
+            del nodes_copy[node_id]
 
-    return nodes, edges
+    return nodes_copy, edges_copy
 
 
 def convert_to_vector(graph):

@@ -1,0 +1,5 @@
+102-6: missing cardinality
+104-4: weak entity seen as light grey, missing cardinality, no distinction between relation and identifying relation
+105-4: random extra relationship, assign review extra self-relationship, same issue as before
+112-6: random extra relationship, submissions self-relationship
+114-1: submissions self-relationship

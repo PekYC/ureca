@@ -9,9 +9,12 @@ import matplotlib.pyplot as plt
 from utils import parse_drawio_xml, merge_attributes_into_dictionary
 
 
-INPUT_PATH = "data/experiments"
+INPUT_PATH = "data/Lab 3 Final"
 
 for file in os.listdir(INPUT_PATH):
+    if not file.endswith(".xml"):
+        print(file)
+        continue
     nodes, edges = parse_drawio_xml(os.path.join(INPUT_PATH, file))
     print(f"Extracted {len(nodes)} nodes and {len(edges)} connections.")
 
@@ -46,6 +49,16 @@ for file in os.listdir(INPUT_PATH):
 
     pos = {node_id: (data["centroid"][0], data["centroid"][1]) for node_id, data in G.nodes(data=True)}
 
+    type_colors = {
+        "Entity": "lightblue",
+        "Relationship": "lightgreen",
+        "Attribute": "lightyellow",
+    }
+    node_colors = [
+        type_colors.get(data.get("type"), "lightgray")
+        for _, data in G.nodes(data=True)
+    ]
+
     # 3. Draw the graph using those fixed positions
     plt.figure(figsize=(12, 8))
     plt.title(file, fontsize=12, fontweight="bold")
@@ -54,7 +67,7 @@ for file in os.listdir(INPUT_PATH):
         pos=pos,                 # Forces nodes into their original Draw.io positions
         with_labels=True, 
         labels={node_id: data.get("label", node_id) for node_id, data in G.nodes(data=True)},
-        node_color="lightblue", 
+        node_color=node_colors, 
         node_size=800, 
         font_size=8,
         arrows=False,           

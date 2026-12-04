@@ -39,13 +39,23 @@ def process_and_plot(filepath):
     print(vector)
 
     pos = {nid: (data["centroid"][0], data["centroid"][1]) for nid, data in G.nodes(data=True)}
+    type_colors = {
+        "Entity": "lightblue",
+        "Relationship": "lightgreen",
+        "Attribute": "lightyellow",
+    }
+    node_colors = [
+        type_colors.get(data.get("type"), "lightgray")
+        for _, data in G.nodes(data=True)
+    ]
+
     plt.figure(figsize=(12, 8))
     nx.draw(
         G,
         pos=pos,
         with_labels=True,
         labels={nid: data.get("label", nid) for nid, data in G.nodes(data=True)},
-        node_color="lightblue",
+        node_color=node_colors,
         node_size=800,
         font_size=8,
         arrows=False,
