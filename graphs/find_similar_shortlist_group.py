@@ -46,7 +46,10 @@ for file in target_files:
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
     
-    G.add_edges_from(edges)
+    G.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
     vectors[file] = convert_to_vector(G)
 
 # 3. Perform exhaustive pairwise comparison

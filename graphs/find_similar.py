@@ -39,13 +39,17 @@ G1 = nx.DiGraph()
 for node_id, data in nodes.items():
     G1.add_node(node_id, **data)
 
-for u, v, attr in edges:
+for edge in edges:
+    u, v = edge["src"], edge["tgt"]
     if u not in nodes:
         print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
     if v not in nodes:
         print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
 
-G1.add_edges_from(edges)
+G1.add_edges_from(
+    (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+    for e in edges
+)
 
 target_vector = convert_to_vector(G1)
 print(target_vector.keys())
@@ -82,13 +86,17 @@ for file in target_files:
     for node_id, data in nodes.items():
         G2.add_node(node_id, **data)
 
-    for u, v, attr in edges:
+    for edge in edges:
+        u, v = edge["src"], edge["tgt"]
         if u not in nodes:
             print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
         if v not in nodes:
             print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
 
-    G2.add_edges_from(edges)
+    G2.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
 
     compare_vector = convert_to_vector(G2)
     print_log(compare_vector.keys())

@@ -26,13 +26,17 @@ def make_graph(xml_file):
         G.add_node(node_id, **data)
 
     # For troubleshooting
-    for u, v, attr in edges:
+    for edge in edges:
+        u, v = edge["src"], edge["tgt"]
         if u not in nodes:
             print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
         if v not in nodes:
             print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
 
-    G.add_edges_from(edges)
+    G.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
 
     return G
 

@@ -26,6 +26,7 @@ def parse_drawio_xml(file_path):
     nodes = {}
     edges = []
     referential_constraints = {}
+    floating_markers = {}
 
     def clean_text(raw_val):
         """
@@ -76,6 +77,27 @@ def parse_drawio_xml(file_path):
             return "01"
 
         return "m"
+
+    def is_floating_constraint_marker(style, label, w, h, node_type):
+        """Detect small, unlabeled makeshift arc/constraint shapes (stencils, sockets, images, etc.)."""
+        if label:
+            return False
+        if w <= 0 or h <= 0 or w > 40 or h > 40:
+            return False
+        return (
+            "shape=stencil(" in style
+            or "shape=requiredInterface" in style
+            or "shape=image" in style
+            or node_type in ("Unknown", "Attribute")
+        )
+
+    def point_to_segment_dist(px, py, x1, y1, x2, y2):
+        """Shortest Euclidean distance from point (px, py) to segment (x1, y1)-(x2, y2)."""
+        dx, dy = x2 - x1, y2 - y1
+        if dx == 0.0 and dy == 0.0:
+            return math.hypot(px - x1, py - y1)
+        t = max(0.0, min(1.0, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy)))
+        return math.hypot(px - (x1 + t * dx), py - (y1 + t * dy))
 
     def findIntended(nodes, point_x, point_y, threshold=15.0):
         closest_node = None
@@ -140,22 +162,67 @@ def parse_drawio_xml(file_path):
 
         return findIntended(nodes, tip_x, tip_y)
 
+    cells_by_id = {
+        cell.get("id"): cell
+        for cell in root.findall(".//mxCell")
+        if cell.get("id") is not None
+    }
+
+    def get_absolute_position(cell, local_x=None, local_y=None):
+        """Walk up the parent chain to sum x and y offsets until the canvas root."""
+        if local_x is None or local_y is None:
+            geom = cell.find("mxGeometry")
+            x = float(geom.get("x", 0.0)) if geom is not None else 0.0
+            y = float(geom.get("y", 0.0)) if geom is not None else 0.0
+        else:
+            x, y = float(local_x), float(local_y)
+
+        visited = {cell.get("id")}
+        parent_id = cell.get("parent")
+        while parent_id and parent_id not in ("0", "1") and parent_id not in visited:
+            visited.add(parent_id)
+            parent_cell = cells_by_id.get(parent_id)
+            if parent_cell is None:
+                break
+            parent_geom = parent_cell.find("mxGeometry")
+            if parent_geom is not None:
+                x += float(parent_geom.get("x", 0.0))
+                y += float(parent_geom.get("y", 0.0))
+            parent_id = parent_cell.get("parent")
+
+        return x, y
+
+    edge_ids = {cell.get("id") for cell in root.findall(".//mxCell[@edge='1']")}
+    edge_labels = {}
+
     for cell in root.findall(".//mxCell[@vertex='1']"):
         cell_id = cell.get("id")
 
         if cell_id in ("0", "1"):
             continue # Skipping root layers
 
+        style = cell.get("style", "")
+        style_tokens = [tok.strip() for tok in style.split(";")]
+        if "group" in style_tokens:
+            continue # Exclude group containers from the final nodes dictionary
+
+        parent_id = cell.get("parent")
+        if "edgeLabel" in style or parent_id in edge_ids:
+            lbl = clean_text(cell.get("value", ""))
+            if lbl and parent_id:
+                edge_labels.setdefault(parent_id, []).append(lbl)
+            continue # Do not treat edge labels as graph nodes
+
         # Getting nodes
         geom = cell.find("mxGeometry")
         if geom is not None:
-            x = float(geom.get("x", 0.0))
-            y = float(geom.get("y", 0.0))
+            x, y = get_absolute_position(cell)
             w = float(geom.get('width', 0.0))
             h = float(geom.get('height', 0.0))
 
             # For reconnecting edges later
-            node_type = get_shape_type(cell.get("style", ""))
+            label = clean_text(cell.get("value", ""))
+            node_type = get_shape_type(style)
             if node_type == "Referential Constraint":
                 style_string = cell.get("style")
                 orientation = re.search(r'rotation=(-?\d+\.?\d*)', style_string)
@@ -170,9 +237,15 @@ def parse_drawio_xml(file_path):
                     "end_angle": float(end_match.group(1)) if end_match else 0.0,
                     "direction": direction_match.group(1).lower() if direction_match else 'east'
                 }
+            elif is_floating_constraint_marker(style, label, w, h, node_type):
+                floating_markers[cell_id] = {
+                    "centroid": (x + w / 2.0, y + h / 2.0),
+                    "bbox": (x, y, w, h),
+                    "cardinality": "=1",
+                }
             else:
                 nodes[cell_id] = {
-                    "label": clean_text(cell.get("value", "")),
+                    "label": label,
                     "type": node_type,
                     "centroid": (x+w/2.0, y+h/2.0),
                     "bbox": (x, y, w, h) 
@@ -181,17 +254,28 @@ def parse_drawio_xml(file_path):
                 }
 
     print(f"All {len(nodes)} nodes and {len(referential_constraints)} ref cons added!")
+    marker_attached_edges = {}
     for cell in root.findall(".//mxCell[@edge='1']"):
         src = cell.get("source")
         tgt = cell.get("target")
         cardinality = get_edge_cardinality(cell.get("style", ""))
 
+        label_parts = []
+        direct_label = clean_text(cell.get("value", ""))
+        if direct_label:
+            label_parts.append(direct_label)
+        label_parts.extend(edge_labels.get(cell.get("id"), []))
+        label = " ".join(label_parts)
+
         if src is None:
             src_point_tag = cell.find("./mxGeometry/mxPoint[@as='sourcePoint']")
 
             if src_point_tag is not None:
-                src_x = float(src_point_tag.get("x", 0.0))
-                src_y = float(src_point_tag.get("y", 0.0))
+                src_x, src_y = get_absolute_position(
+                    cell,
+                    src_point_tag.get("x", 0.0),
+                    src_point_tag.get("y", 0.0),
+                )
 
                 src = findIntended(nodes, src_x, src_y)
                 # print(f"Fixed a src! New source is {nodes[src]["label"]}. It has {nodes[src]["centroid"]}")
@@ -200,8 +284,11 @@ def parse_drawio_xml(file_path):
             tgt_point_tag = cell.find("./mxGeometry/mxPoint[@as='targetPoint']")
 
             if tgt_point_tag is not None:
-                tgt_x = float(tgt_point_tag.get("x", 0.0))
-                tgt_y = float(tgt_point_tag.get("y", 0.0))
+                tgt_x, tgt_y = get_absolute_position(
+                    cell,
+                    tgt_point_tag.get("x", 0.0),
+                    tgt_point_tag.get("y", 0.0),
+                )
 
                 tgt = findIntended(nodes, tgt_x, tgt_y)
                 # print(f"Fixed a tgt! New target is {nodes[tgt]["label"]}. It has {nodes[tgt]["centroid"]}")
@@ -219,11 +306,65 @@ def parse_drawio_xml(file_path):
             tgt = node_id
             cardinality = "=1"
 
+        if src in floating_markers and tgt in nodes:
+            marker_attached_edges.setdefault(src, []).append((tgt, label))
+            continue
+        elif tgt in floating_markers and src in nodes:
+            marker_attached_edges.setdefault(tgt, []).append((src, label))
+            continue
+
         if src and tgt:
             if src in nodes and tgt in nodes:
-                edges.append((src, tgt, {"cardinality":cardinality}))
+                edges.append({
+                    "src": src,
+                    "tgt": tgt,
+                    "cardinality": cardinality,
+                    "label": label,
+                })
             else:
                 print(f"Edge with missing src or tgt found. Details: src={src}, tgt={tgt}")
+
+    # Resolve floating constraint markers (stencils, sockets, images, tiny unlabeled shapes)
+    for marker_id, mdata in floating_markers.items():
+        attached = marker_attached_edges.get(marker_id, [])
+        if len(attached) >= 2:
+            # Marker sits as a waypoint between two nodes: merge into a single constrained edge
+            node_a, lbl_a = attached[0]
+            node_b, lbl_b = attached[1]
+            combined_label = " ".join(p for p in (lbl_a, lbl_b) if p)
+            edges.append({
+                "src": node_a,
+                "tgt": node_b,
+                "cardinality": mdata["cardinality"],
+                "label": combined_label,
+            })
+        elif len(attached) == 1:
+            # Marker sits at one end of an edge: snap marker to nearest other node
+            node_a, lbl_a = attached[0]
+            cx, cy = mdata["centroid"]
+            other_nodes = {nid: nd for nid, nd in nodes.items() if nid != node_a}
+            node_b = findIntended(other_nodes, cx, cy, threshold=25.0)
+            if node_b:
+                edges.append({
+                    "src": node_a,
+                    "tgt": node_b,
+                    "cardinality": mdata["cardinality"],
+                    "label": lbl_a,
+                })
+        elif edges:
+            # Overlay marker placed on top of an existing edge: upgrade nearest edge's cardinality
+            cx, cy = mdata["centroid"]
+            best_edge = None
+            best_dist = float("inf")
+            for edge in edges:
+                x1, y1 = nodes[edge["src"]]["centroid"]
+                x2, y2 = nodes[edge["tgt"]]["centroid"]
+                dist = point_to_segment_dist(cx, cy, x1, y1, x2, y2)
+                if dist < best_dist:
+                    best_dist = dist
+                    best_edge = edge
+            if best_edge is not None and best_dist <= 20.0:
+                best_edge["cardinality"] = mdata["cardinality"]
 
     return nodes, edges
 
@@ -234,11 +375,18 @@ def merge_attributes_into_dictionary(nodes, edges):
 
     for node_id, node_data in nodes.items():
         if node_data.get("type") == "Attribute":
-            connected_edges = [edge for edge in edges_copy if edge[0] == node_id or edge[1] == node_id]
+            connected_edges = [
+                edge for edge in edges_copy
+                if edge["src"] == node_id or edge["tgt"] == node_id
+            ]
 
             if connected_edges:
                 connected_edge = connected_edges[0]
-                target_node_id = connected_edge[0] if connected_edge[1] == node_id else connected_edge[1]
+                target_node_id = (
+                    connected_edge["src"]
+                    if connected_edge["tgt"] == node_id
+                    else connected_edge["tgt"]
+                )
 
                 if target_node_id in nodes_copy:
                     if "attributes" not in nodes_copy[target_node_id]:

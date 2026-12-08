@@ -1,3 +1,7 @@
+"""
+    Compare merged attributes with non-merged attributes
+"""
+
 import networkx as nx
 import matplotlib.pyplot as plt
 from utils import (
@@ -20,7 +24,8 @@ def build_graph(nodes, edges):
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
 
-    for u, v, _ in edges:
+    for edge in edges:
+        u, v = edge["src"], edge["tgt"]
         if u not in nodes:
             print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
             ghost_ids.append(u)
@@ -28,7 +33,10 @@ def build_graph(nodes, edges):
             print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
             ghost_ids.append(v)
 
-    G.add_edges_from(edges)
+    G.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
     return G
 
 
@@ -63,7 +71,10 @@ def plot_graph(G, title="ERD Graph"):
         arrows=False,
         edge_color="black",
     )
-    edge_labels = {(u, v): d.get("cardinality", "") for u, v, d in G.edges(data=True)}
+    edge_labels = {
+        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        for u, v, d in G.edges(data=True)
+    }
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7)
 
     plt.title(title)

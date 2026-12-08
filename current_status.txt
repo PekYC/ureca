@@ -25,7 +25,7 @@ To Do:
 - Using the "main method", check how cropping a graph affects the similarity score
 - Experiment VIT using different GPU models
 -- Use CUDA
-- Improve .xml to graph conversion [80%]
+- Improve .xml to graph conversion [100%]
 - Experiment with Greedy String Tiling method. Requires:
 -- Find a way to traverse the graph
 -- Find a way to tokenise each node

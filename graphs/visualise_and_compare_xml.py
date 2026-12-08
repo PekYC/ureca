@@ -28,13 +28,17 @@ def process_and_plot(filepath):
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
 
-    for u, v, _ in edges:
+    for edge in edges:
+        u, v = edge["src"], edge["tgt"]
         if u not in nodes:
             print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
         if v not in nodes:
             print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
 
-    G.add_edges_from(edges)
+    G.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
     vector = convert_to_vector(G)
     print(vector)
 
@@ -61,7 +65,10 @@ def process_and_plot(filepath):
         arrows=False,
         edge_color="black",
     )
-    edge_labels = {(u, v): d.get("cardinality", "") for u, v, d in G.edges(data=True)}
+    edge_labels = {
+        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        for u, v, d in G.edges(data=True)
+    }
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7)
 
     plt.title(filepath)

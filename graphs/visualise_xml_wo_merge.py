@@ -1,0 +1,110 @@
+"""
+    Visualise a single .xml file as a NetworkX graph WITHOUT merging
+    attributes into entities, displayed side-by-side with its corresponding .png.
+"""
+
+import os
+import sys
+import networkx as nx
+import matplotlib.pyplot as plt
+import matplotlib.image as mpimg
+from utils import parse_drawio_xml
+
+
+FILE_PATH = "data/Lab 3 Final/253-4-48.xml"
+
+TYPE_COLORS = {
+    "Entity": "lightblue",
+    "Weak Entity": "cornflowerblue",
+    "Relationship": "lightgreen",
+    "Weak Relationship": "mediumseagreen",
+    "Attribute": "lightyellow",
+    "Text": "red"
+}
+
+
+def plot_graph_with_png(G, xml_filename, png_path):
+    """Display the parsed NetworkX graph side-by-side with its corresponding PNG."""
+    if all("centroid" in data for _, data in G.nodes(data=True)):
+        pos = {nid: (data["centroid"][0], data["centroid"][1]) for nid, data in G.nodes(data=True)}
+    else:
+        pos = nx.spring_layout(G)
+
+    node_colors = [
+        TYPE_COLORS.get(data.get("type"), "lightgray")
+        for _, data in G.nodes(data=True)
+    ]
+
+    fig, (ax_graph, ax_img) = plt.subplots(1, 2, figsize=(20, 9))
+
+    # Left: Parsed NetworkX graph
+    ax_graph.set_title(f"{xml_filename} (Parsed Graph — No Merge)", fontsize=12, fontweight="bold")
+    nx.draw(
+        G,
+        pos=pos,
+        ax=ax_graph,
+        with_labels=True,
+        labels={nid: data.get("label", nid) for nid, data in G.nodes(data=True)},
+        node_color=node_colors,
+        node_size=800,
+        font_size=8,
+        arrows=False,
+        edge_color="black",
+    )
+    edge_labels = {
+        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        for u, v, d in G.edges(data=True)
+    }
+    nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7, ax=ax_graph)
+    ax_graph.invert_yaxis()
+
+    # Right: Corresponding PNG render
+    if os.path.exists(png_path):
+        img = mpimg.imread(png_path)
+        ax_img.imshow(img)
+        ax_img.set_title(os.path.basename(png_path), fontsize=12, fontweight="bold")
+    else:
+        ax_img.text(
+            0.5,
+            0.5,
+            f"No matching PNG found:\n{os.path.basename(png_path)}",
+            ha="center",
+            va="center",
+            fontsize=12,
+        )
+        ax_img.set_title("PNG Missing", fontsize=12, fontweight="bold")
+    ax_img.axis("off")
+
+    plt.tight_layout()
+    plt.show()
+
+
+if __name__ == "__main__":
+    xml_path = sys.argv[1] if len(sys.argv) > 1 else FILE_PATH
+    png_path = os.path.splitext(xml_path)[0] + ".png"
+    xml_filename = os.path.basename(xml_path)
+
+    nodes, edges = parse_drawio_xml(xml_path)
+    print(f"[{xml_filename}] Extracted {len(nodes)} nodes and {len(edges)} connections (unmerged).")
+
+    for edge in edges:
+        source, target = edge["src"], edge["tgt"]
+        lbl = f" [{edge['label']}]" if edge["label"] else ""
+        print(f"  [{nodes[source]['label']} -> {nodes[target]['label']}] ({edge['cardinality']}){lbl}")
+
+    G = nx.DiGraph()
+    for node_id, data in nodes.items():
+        G.add_node(node_id, **data)
+
+    for edge in edges:
+        u, v = edge["src"], edge["tgt"]
+        if u not in nodes:
+            print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
+        if v not in nodes:
+            print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
+
+    G.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
+    plot_graph_with_png(G, xml_filename, png_path)

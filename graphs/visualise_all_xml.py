@@ -25,8 +25,8 @@ for file in os.listdir(INPUT_PATH):
     print(edges)
 
     for edge in edges:
-        source = edge[0]
-        target = edge[1]
+        source = edge["src"]
+        target = edge["tgt"]
 
         print(f"[{nodes[source]['label']} -> {nodes[target]['label']}]")
 
@@ -35,13 +35,17 @@ for file in os.listdir(INPUT_PATH):
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
 
-    for u, v, attr in edges:
+    for edge in edges:
+        u, v = edge["src"], edge["tgt"]
         if u not in nodes:
             print(f"Ghost Node Found! ID {u} is in an edge but missing from nodes.")
         if v not in nodes:
             print(f"Ghost Node Found! ID {v} is in an edge but missing from nodes.")
 
-    G.add_edges_from(edges)
+    G.add_edges_from(
+        (e["src"], e["tgt"], {"cardinality": e["cardinality"], "label": e["label"]})
+        for e in edges
+    )
 
     # 2. Extract the exact (x, y) coordinates you calculated in Phase 1
     # for node_id, data in G.nodes(data=True):
@@ -74,8 +78,11 @@ for file in os.listdir(INPUT_PATH):
         edge_color="black"       # Ensure edges are visible
     )
 
-    # Optional: Draw the edge attributes (cardinalities)
-    edge_labels = {(u, v): d.get("cardinality", "") for u, v, d in G.edges(data=True)}
+    # Optional: Draw the edge attributes (cardinalities and labels)
+    edge_labels = {
+        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        for u, v, d in G.edges(data=True)
+    }
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7)
 
     # Remember to invert the Y-axis so it matches Draw.io's screen coordinates
