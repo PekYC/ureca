@@ -36,7 +36,7 @@ Detection approaches in this repository:
 ---
 
 ## Repository Structure
-- **`graphs/`**: XML-to-graph parsing & Exas vectorization (`utils.py`), pairwise/shortlist similarity scripts (`direct_comparer.py`, `find_similar.py`, `find_similar_shortlist.py`, `find_similar_shortlist_group.py`), and visualization helpers (`visualise_xml.py`, `visualise_all_xml.py`, `visualise_and_compare_xml.py`).
+- **`graphs/`**: XML-to-graph parsing & Exas vectorization (`utils.py`), pairwise/shortlist similarity scripts (`direct_comparer.py`, `find_similar.py`, `find_similar_shortlist.py`, `find_similar_shortlist_group.py`), visualization helpers (`visualise_xml.py`, `visualise_all_xml.py`, `visualise_and_compare_xml.py`, `visualise_xml_wo_merge.py`, `visualise_all_xml_wo_merge.py`), and debug/scratch scripts (`temp2.py`, `troubleshooter.py`, `try.py`).
 - **`phash/`**: Perceptual-hash FAISS indexing (`initiate.py`), threshold evaluation (`generate_report.py`), duplicate check (`check_dup.py`), `utils.py`, `temp.py`, `faiss_index_256`, `index_metadata.json`.
 - **`vit/`**: ViT embedding FAISS indexing (`initiate.py`), threshold evaluation (`generate_report.py`), duplicate check (`check_dup.py`), `model.py`, `utils.py`, `temp.py`, `faiss_index`, `index_metadata.json`.
 - **`sift/`**: Experimental SIFT matching (`test.py`, `test.png`).
@@ -48,18 +48,29 @@ Detection approaches in this repository:
 ## Agent Status & Experiment Log
 > Auto-updated after major milestones. Keep entries crisp and concise.
 
-**Last Updated:** 2026-12-03
+**Last Updated:** 2026-12-08
 
 ### Current State
-- Primary dataset ready at `data/Lab 3 Final/` (273 `.xml` + 273 `.png`, 2 pairs in `plagiarisms.txt`).
-- `graphs/` pipeline consolidated into `graphs/utils.py` and pointed at `data/Lab 3 Final/` / `data/experiments/`.
-- `phash/` and `vit/` scripts still reference old paths (`data/full_data_final`) and have not yet been pointed at `data/Lab 3 Final/`.
+- Primary dataset at `data/Lab 3 Final/` (273 `.xml` + 273 `.png`, 3 pairs in `plagiarisms.txt`). Note: `365-2-48.xml` and `371-7-48.xml` were trimmed to keep only `Page-3` (`pages="1"`) since `365-2` is a plagiarism of `371-7`; multi-page splitting is deferred to future work.
+- **XML-to-graph parser (`graphs/utils.py`) completed**:
+  - Classifies `Entity`, `Weak Entity`, `Relationship`, `Weak Relationship` (`double=1`), `Attribute`, `Subclass`, `Text`.
+  - Edges returned as dicts `{"src", "tgt", "cardinality", "label"}` (`"=1"` curved/halfCircle/arc, `"01"` pointed arrow, `"m"` plain line); `edgeLabel` child cells excluded from `nodes` and attached to parent edges. All `graphs/` callers updated.
+  - Walks `parent` chain for absolute `(x, y)` coordinates and excludes `style="group"` containers.
+  - Resolves floating makeshift constraint markers (`shape=stencil(`, `shape=requiredInterface`, `shape=image`, tiny `<=40x40` unlabeled shapes) by dropping them from `nodes` and upgrading/merging nearest/attached edges to `"=1"` (0 `Unknown` nodes across all 273 XMLs).
+  - Known edge case: `253-4-48.xml` uses comb/bus-style trunk lines for attributes (dangling branch edges touch the trunk edge rather than the entity).
+- `phash/` and `vit/` scripts still reference old paths (`data/full_data_final`).
 
 ### Milestones
 - **2026-12-03**: Prepared `data/Lab 3 Final/` (273 `.xml`/`.png` pairs), configured `AGENTS.md`, and consolidated `graphs/xml_to_graph.py` + `graphs/vectoriser.py` into `graphs/utils.py`.
+- **2026-12-04 – 2026-12-08**: Completed `parse_drawio_xml` improvements (weak relationships, `=1`/`01`/`m` cardinalities, edge dict format with `label`, parent-chain absolute positioning + group removal, floating constraint marker resolution); added type-colouring and side-by-side `.png` visualisation scripts (`visualise_xml_wo_merge.py`, `visualise_all_xml_wo_merge.py`, `temp2.py`); trimmed `365-2-48.xml` and `371-7-48.xml` to `Page-3`.
 
 ### Experiments (Succeeded / Failed)
-- *(None logged yet.)*
+- **2026-12-08**: Full-dataset parse audit on `data/Lab 3 Final/` — 273/273 XMLs parsed cleanly with 0 remaining `Unknown` nodes.
 
 ### Next Steps
-- Await user direction (e.g., repointing scripts to `data/Lab 3 Final/`, expanding `plagiarisms.txt`, or running benchmarks).
+- **Implement graph-to-1D-tokenization algorithm** (agreed design, awaiting user's Euclidean subtree normalization details):
+  - Output **two equal-length 1D arrays**:
+    1. **Structural array**: pure, modifier-free blocks (`Entity`, `Attr`, …, `Rel`, …, `Entity_End`) so Longest Common Substring (LCS) is never broken by omitted/changed modifiers; treat `Subclass` (`ISA`) the same as `Rel`.
+    2. **Modifier array**: aligned 1-to-1 by index with the structural array, storing each token's modifiers (`Weak`, cardinality, etc.).
+  - **Canonical entity ordering**: start with the entity having the longest token block, then greedily pick the next most similar remaining entity via **Euclidean subtree normalization** (spec to be provided by user).
+  - **Final similarity comparison**: to be decided after tokenization and ordering are implemented.
