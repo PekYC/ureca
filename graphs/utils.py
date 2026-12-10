@@ -404,12 +404,14 @@ def convert_to_vector(graph):
     counts = Counter()
     for node, data in graph.nodes(data=True):
         ntype = data.get("type", "unknown")
-        in_d, out_d = graph.in_degree(node), graph.out_degree(node)
-        counts[f"node_{ntype}_{in_d}_{out_d}"] += 1
+        deg = graph.degree(node)
+        counts[f"node_{ntype}_{deg}"] += 1
 
     for u, v in graph.edges():
-        t_u, t_v = graph.nodes[u].get("type"), graph.nodes[v].get("type")
-        counts[f"path_{t_u}_{t_v}"] += 1
+        t_u = str(graph.nodes[u].get("type", "unknown"))
+        t_v = str(graph.nodes[v].get("type", "unknown"))
+        t_a, t_b = sorted((t_u, t_v))
+        counts[f"path_{t_a}_{t_b}"] += 1
 
     return counts
 

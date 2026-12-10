@@ -35,7 +35,7 @@ print(f"Extracted {len(nodes)} nodes and {len(edges)} connections.")
 print("Merging attributes...")
 nodes, edges = merge_attributes_into_dictionary(nodes, edges)
 
-G1 = nx.DiGraph()
+G1 = nx.MultiGraph()
 for node_id, data in nodes.items():
     G1.add_node(node_id, **data)
 
@@ -82,7 +82,7 @@ for file in target_files:
     print("Merging attributes...")
     nodes, edges = merge_attributes_into_dictionary(nodes, edges)
 
-    G2 = nx.DiGraph()
+    G2 = nx.MultiGraph()
     for node_id, data in nodes.items():
         G2.add_node(node_id, **data)
 

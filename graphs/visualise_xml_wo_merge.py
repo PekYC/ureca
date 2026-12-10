@@ -51,10 +51,11 @@ def plot_graph_with_png(G, xml_filename, png_path):
         arrows=False,
         edge_color="black",
     )
-    edge_labels = {
-        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
-        for u, v, d in G.edges(data=True)
-    }
+    edge_labels = {}
+    for u, v, d in G.edges(data=True):
+        lbl = f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        key = (u, v) if (v, u) not in edge_labels else (v, u)
+        edge_labels[key] = f"{edge_labels[key]} | {lbl}" if key in edge_labels else lbl
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7, ax=ax_graph)
     ax_graph.invert_yaxis()
 
@@ -92,7 +93,7 @@ if __name__ == "__main__":
         lbl = f" [{edge['label']}]" if edge["label"] else ""
         print(f"  [{nodes[source]['label']} -> {nodes[target]['label']}] ({edge['cardinality']}){lbl}")
 
-    G = nx.DiGraph()
+    G = nx.MultiGraph()
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
 

@@ -31,7 +31,7 @@ for file in os.listdir(INPUT_PATH):
         print(f"[{nodes[source]['label']} -> {nodes[target]['label']}]")
 
     # 1. Ensure your edges list contains the EXACT string IDs used in the nodes dict
-    G = nx.DiGraph()
+    G = nx.MultiGraph()
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
 
@@ -79,10 +79,11 @@ for file in os.listdir(INPUT_PATH):
     )
 
     # Optional: Draw the edge attributes (cardinalities and labels)
-    edge_labels = {
-        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
-        for u, v, d in G.edges(data=True)
-    }
+    edge_labels = {}
+    for u, v, d in G.edges(data=True):
+        lbl = f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        key = (u, v) if (v, u) not in edge_labels else (v, u)
+        edge_labels[key] = f"{edge_labels[key]} | {lbl}" if key in edge_labels else lbl
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7)
 
     # Remember to invert the Y-axis so it matches Draw.io's screen coordinates

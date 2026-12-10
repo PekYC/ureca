@@ -18,13 +18,13 @@ file_2_path = "data/Lab 3 Final/78-7-48.xml"
 
 
 def process_and_plot(filepath):
-    """Parse a Draw.io/XML file into a DiGraph, compute its feature vector, and plot it."""
+    """Parse a Draw.io/XML file into a MultiGraph, compute its feature vector, and plot it."""
     nodes, edges = parse_drawio_xml(filepath)
     print(f"[{filepath}] Extracted {len(nodes)} nodes and {len(edges)} connections.")
 
     nodes, edges = merge_attributes_into_dictionary(nodes, edges)
 
-    G = nx.DiGraph()
+    G = nx.MultiGraph()
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
 
@@ -65,10 +65,11 @@ def process_and_plot(filepath):
         arrows=False,
         edge_color="black",
     )
-    edge_labels = {
-        (u, v): f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
-        for u, v, d in G.edges(data=True)
-    }
+    edge_labels = {}
+    for u, v, d in G.edges(data=True):
+        lbl = f"{d.get('cardinality', '')} ({d['label']})" if d.get("label") else d.get("cardinality", "")
+        key = (u, v) if (v, u) not in edge_labels else (v, u)
+        edge_labels[key] = f"{edge_labels[key]} | {lbl}" if key in edge_labels else lbl
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=7)
 
     plt.title(filepath)

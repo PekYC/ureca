@@ -42,7 +42,7 @@ for file in target_files:
     nodes, edges = parse_drawio_xml(os.path.join(base_path, file))
     nodes, edges = merge_attributes_into_dictionary(nodes, edges)
 
-    G = nx.DiGraph()
+    G = nx.MultiGraph()
     for node_id, data in nodes.items():
         G.add_node(node_id, **data)
     

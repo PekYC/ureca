@@ -26,7 +26,7 @@ To Do:
 - Experiment VIT using different GPU models
 -- Use CUDA
 - Improve .xml to graph conversion [100%]
-- Experiment with Greedy String Tiling method. Requires:
+- Experiment with Greedy String Tiling method. [...processing]
 -- Find a way to traverse the graph
 -- Find a way to tokenise each node
 -- Find a way to implement GST

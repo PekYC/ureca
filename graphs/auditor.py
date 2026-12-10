@@ -34,7 +34,7 @@ for file in xml_files:
         issues.append(f"{unknowns} Unknown node types")
 
     # 4. Build graph and check topology anomalies
-    G = nx.DiGraph()
+    G = nx.MultiGraph()
     for nid, data in nodes.items():
         G.add_node(nid, **data)
     G.add_edges_from(

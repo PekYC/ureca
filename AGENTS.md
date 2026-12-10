@@ -4,7 +4,7 @@
 Undergraduate research project (URECA) developing an automated **near-duplicate plagiarism detector for Chen's notation Entity-Relationship Diagrams (ERDs)** exported from Draw.io (`.xml` sources paired with rendered `.png` images).
 
 Detection approaches in this repository:
-1. **Graph / Structural XML Pipeline (`graphs/`)**: Parses `.xml` ERDs into NetworkX `DiGraph`s, vectorizes graph structure, and computes cosine similarity.
+1. **Graph / Structural XML Pipeline (`graphs/`)**: Parses `.xml` ERDs into undirected NetworkX `MultiGraph`s, vectorizes graph structure, and computes cosine similarity.
 2. **Perceptual Hashing (`phash/`)**: Hashes `.png` renders into a FAISS index.
 3. **Vision Transformer Embeddings (`vit/`)**: Extracts `timm`/PyTorch visual embeddings from `.png` renders into a FAISS index.
 4. **SIFT (`sift/`)**: Experimental keypoint-based image matching.
@@ -48,7 +48,7 @@ Detection approaches in this repository:
 ## Agent Status & Experiment Log
 > Auto-updated after major milestones. Keep entries crisp and concise.
 
-**Last Updated:** 2026-12-08
+**Last Updated:** 2026-12-10
 
 ### Current State
 - Primary dataset at `data/Lab 3 Final/` (273 `.xml` + 273 `.png`, 3 pairs in `plagiarisms.txt`). Note: `365-2-48.xml` and `371-7-48.xml` were trimmed to keep only `Page-3` (`pages="1"`) since `365-2` is a plagiarism of `371-7`; multi-page splitting is deferred to future work.
@@ -63,6 +63,7 @@ Detection approaches in this repository:
 ### Milestones
 - **2026-12-03**: Prepared `data/Lab 3 Final/` (273 `.xml`/`.png` pairs), configured `AGENTS.md`, and consolidated `graphs/xml_to_graph.py` + `graphs/vectoriser.py` into `graphs/utils.py`.
 - **2026-12-04 – 2026-12-08**: Completed `parse_drawio_xml` improvements (weak relationships, `=1`/`01`/`m` cardinalities, edge dict format with `label`, parent-chain absolute positioning + group removal, floating constraint marker resolution); added type-colouring and side-by-side `.png` visualisation scripts (`visualise_xml_wo_merge.py`, `visualise_all_xml_wo_merge.py`, `temp2.py`); trimmed `365-2-48.xml` and `371-7-48.xml` to `Page-3`.
+- **2026-12-10**: Switched all `graphs/` scripts from `nx.DiGraph` to undirected `nx.MultiGraph` (preserving parallel edges for recursive relationships) and updated `convert_to_vector` in `graphs/utils.py` to use undirected degree and sorted endpoint type pairs.
 
 ### Experiments (Succeeded / Failed)
 - **2026-12-08**: Full-dataset parse audit on `data/Lab 3 Final/` — 273/273 XMLs parsed cleanly with 0 remaining `Unknown` nodes.
