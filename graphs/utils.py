@@ -440,9 +440,9 @@ def tokenise(graph):
     }
     type_priority = {
         "rel": 0,
-        "ent": 0,
-        "isa": 1,
-        "attr": 2,
+        "ent": 1,
+        "isa": 2,
+        "attr": 3,
     }
     cardinality_priority = {
         "=1": 0,
@@ -477,34 +477,39 @@ def tokenise(graph):
         )
 
         other_nodes_data = [pair[0] for pair in neighbors]
-        edges_data = [pair[1] for pair in neighbors]
+
+        block_struct = []
+        block_detail = []
 
         if "Entity" in node_type:
-            structure_arr.append("ent")
-            detail_arr.append({"weak": "Weak" in node_type})
+            block_struct.append("ent")
+            block_detail.append({"weak": "Weak" in node_type})
         elif "Relationship" in node_type:  # Relationship with attributes, "upgraded" to entity level
             if "Attribute" in other_nodes_data:
-                structure_arr.append("rel_ent")
-                detail_arr.append({"weak": "Weak" in node_type})
+                block_struct.append("rel_ent")
+                block_detail.append({"weak": "Weak" in node_type})
             else:
                 continue  # Relationship without attributes, skipped
 
         for neighbor_type, cardinality in neighbors:
+            block_struct.append(mapper[neighbor_type])
             if "Relationship" in neighbor_type or "Entity" in neighbor_type:
-                detail_arr.append({
+                block_detail.append({
                     "weak": "Weak" in neighbor_type,
                     "cardinality": cardinality,
                 })
             else:
-                detail_arr.append({})
+                block_detail.append({})
 
-        structure_arr += [mapper[t] for t in other_nodes_data]
         if "Entity" in node_type:
-            structure_arr.append("ent_end")
-            detail_arr.append({})
+            block_struct.append("ent_end")
+            block_detail.append({})
         elif "Relationship" in node_type:  # Relationship with attributes, "upgraded" to entity level
-            structure_arr.append("rel_ent_end")
-            detail_arr.append({})
+            block_struct.append("rel_ent_end")
+            block_detail.append({})
+
+        structure_arr.append(block_struct)
+        detail_arr.append(block_detail)
 
     return structure_arr, detail_arr
 
