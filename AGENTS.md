@@ -63,15 +63,10 @@ Detection approaches in this repository:
 ### Milestones
 - **2026-12-03**: Prepared `data/Lab 3 Final/` (273 `.xml`/`.png` pairs), configured `AGENTS.md`, and consolidated `graphs/xml_to_graph.py` + `graphs/vectoriser.py` into `graphs/utils.py`.
 - **2026-12-04 – 2026-12-08**: Completed `parse_drawio_xml` improvements (weak relationships, `=1`/`01`/`m` cardinalities, edge dict format with `label`, parent-chain absolute positioning + group removal, floating constraint marker resolution); added type-colouring and side-by-side `.png` visualisation scripts (`visualise_xml_wo_merge.py`, `visualise_all_xml_wo_merge.py`, `temp2.py`); trimmed `365-2-48.xml` and `371-7-48.xml` to `Page-3`.
-- **2026-12-10**: Switched all `graphs/` scripts from `nx.DiGraph` to undirected `nx.MultiGraph` (preserving parallel edges for recursive relationships) and updated `convert_to_vector` in `graphs/utils.py` to use undirected degree and sorted endpoint type pairs.
+- **2026-12-10**: Switched all `graphs/` scripts from `nx.DiGraph` to undirected `nx.MultiGraph` (preserving parallel edges for recursive relationships), updated `convert_to_vector` in `graphs/utils.py`, and implemented `tokenise()` (2D per-entity/upgraded-relationship blocks with `ent` before `rel_ent`, intra-block sort `rel/ent → isa → attr`) + `euclidean_subtree_normalization()` (L2-normalized `[rel, ent, isa, attr]` vectors, pairwise distance matrices, longest-block-first greedy nearest-neighbor sorting for `ent` and `rel_ent` separately).
 
 ### Experiments (Succeeded / Failed)
 - **2026-12-08**: Full-dataset parse audit on `data/Lab 3 Final/` — 273/273 XMLs parsed cleanly with 0 remaining `Unknown` nodes.
 
 ### Next Steps
-- **Implement graph-to-1D-tokenization algorithm** (agreed design, awaiting user's Euclidean subtree normalization details):
-  - Output **two equal-length 1D arrays**:
-    1. **Structural array**: pure, modifier-free blocks (`Entity`, `Attr`, …, `Rel`, …, `Entity_End`) so Longest Common Substring (LCS) is never broken by omitted/changed modifiers; treat `Subclass` (`ISA`) the same as `Rel`.
-    2. **Modifier array**: aligned 1-to-1 by index with the structural array, storing each token's modifiers (`Weak`, cardinality, etc.).
-  - **Canonical entity ordering**: start with the entity having the longest token block, then greedily pick the next most similar remaining entity via **Euclidean subtree normalization** (spec to be provided by user).
-  - **Final similarity comparison**: to be decided after tokenization and ordering are implemented.
+- Flatten ESN-sorted `(structure_arr, detail_arr)` into final 1D arrays and implement the similarity comparison algorithm (e.g., LCS on `structure_arr` + modifier scoring on `detail_arr`).

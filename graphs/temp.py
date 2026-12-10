@@ -1,5 +1,6 @@
 import networkx as nx
-from utils import parse_drawio_xml, tokenise
+import numpy as np
+from utils import parse_drawio_xml, tokenise, euclidean_subtree_normalization as esn
 
 file = "data/Lab 3 Final/106-4-48.xml"
 
@@ -22,5 +23,10 @@ G.add_edges_from(
 
 structure_blocks, detail_blocks = tokenise(G)
 assert len(structure_blocks) == len(detail_blocks)
+# print(structure_blocks)
+# print(detail_blocks)
+
+sorted_structure, sorted_detail = esn(structure_blocks, detail_blocks)
+
 print(structure_blocks)
-print(detail_blocks)
+print(sorted_structure)

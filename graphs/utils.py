@@ -18,10 +18,9 @@ tokens, one is for structure, the other is for detail.
 import math
 import re
 import copy
+import numpy as np
 import xml.etree.ElementTree as ET
 from collections import Counter
-
-import numpy as np
 
 
 def parse_drawio_xml(file_path):
@@ -450,8 +449,10 @@ def tokenise(graph):
         "m": 2,
     }
 
-    structure_arr = []
-    detail_arr = []
+    ent_structure_arr = []
+    ent_detail_arr = []
+    rel_ent_structure_arr = []
+    rel_ent_detail_arr = []
 
     # Getting type
     for node_id, data in graph.nodes(data=True):
@@ -504,13 +505,79 @@ def tokenise(graph):
         if "Entity" in node_type:
             block_struct.append("ent_end")
             block_detail.append({})
+            ent_structure_arr.append(block_struct)
+            ent_detail_arr.append(block_detail)
         elif "Relationship" in node_type:  # Relationship with attributes, "upgraded" to entity level
             block_struct.append("rel_ent_end")
             block_detail.append({})
+            rel_ent_structure_arr.append(block_struct)
+            rel_ent_detail_arr.append(block_detail)
 
-        structure_arr.append(block_struct)
-        detail_arr.append(block_detail)
+    structure_arr = ent_structure_arr + rel_ent_structure_arr
+    detail_arr = ent_detail_arr + rel_ent_detail_arr
 
     return structure_arr, detail_arr
 
+
+def euclidean_subtree_normalization(structure_arr, detail_arr):
+    def compute_distance_matrix(vectors):
+        if not vectors:
+            return np.empty((0, 0), dtype=float)
+        arr = np.array(vectors, dtype=float)
+        diff = arr[:, np.newaxis, :] - arr[np.newaxis, :, :]
+        return np.sqrt(np.sum(diff ** 2, axis=-1))
+
+    ent_vector_arr = []
+    rel_ent_vector_arr = []
+    for arr in structure_arr:
+        c = Counter(arr[1:])
+        vector = [c['rel'], c['ent'], c['isa'], c['attr']]
+
+        # Normalizing
+        norm = math.sqrt(sum(x * x for x in vector))
+        if norm > 0:
+            vector = [x / norm for x in vector]
+        else:
+            vector = [0.0, 0.0, 0.0, 0.0]
+
+        # Appending to the right array
+        if arr[0] == "ent":
+            ent_vector_arr.append(vector)
+        else:
+            rel_ent_vector_arr.append(vector)
+
+    def sort_group(group_struct, group_detail, dist_matrix):
+        n = len(group_struct)
+        if n <= 1:
+            return list(group_struct), list(group_detail)
+
+        # Start with the block having the most tokens (ties keep appearance order)
+        curr = max(range(n), key=lambda i: len(group_struct[i]))
+        order = [curr]
+        remaining = [i for i in range(n) if i != curr]
+
+        while remaining:
+            nxt = min(remaining, key=lambda i: dist_matrix[curr, i])
+            order.append(nxt)
+            remaining.remove(nxt)
+            curr = nxt
+
+        return [group_struct[i] for i in order], [group_detail[i] for i in order]
+
+    ent_dist_matrix = compute_distance_matrix(ent_vector_arr)
+    rel_ent_dist_matrix = compute_distance_matrix(rel_ent_vector_arr)
+
+    n_ent = len(ent_vector_arr)
+    sorted_ent_struct, sorted_ent_detail = sort_group(
+        structure_arr[:n_ent], detail_arr[:n_ent], ent_dist_matrix
+    )
+    sorted_rel_struct, sorted_rel_detail = sort_group(
+        structure_arr[n_ent:], detail_arr[n_ent:], rel_ent_dist_matrix
+    )
+
+    sorted_structure = sorted_ent_struct + sorted_rel_struct
+    sorted_detail = sorted_ent_detail + sorted_rel_detail
+
+    return sorted_structure, sorted_detail
+        
 
