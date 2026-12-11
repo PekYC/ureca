@@ -1,7 +1,7 @@
 import os
 import xml.etree.ElementTree as ET
 import networkx as nx
-from utils import parse_drawio_xml
+from graphs.utils import parse_drawio_xml
 
 INPUT_PATH = "data/Lab 3 Final"
 xml_files = sorted(f for f in os.listdir(INPUT_PATH) if f.endswith(".xml"))

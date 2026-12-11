@@ -6,7 +6,7 @@
 
 import networkx as nx
 import matplotlib.pyplot as plt
-from utils import parse_drawio_xml, merge_attributes_into_dictionary
+from graphs.utils import parse_drawio_xml, merge_attributes_into_dictionary
 
 nodes, edges = parse_drawio_xml("data/Lab 3 Final/78-7-48.xml")
 print(f"Extracted {len(nodes)} nodes and {len(edges)} connections.")

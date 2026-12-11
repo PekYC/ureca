@@ -1,12 +1,12 @@
 """
     For a given file in "target_file", return the GST token similarity scores
-    of all other xml comparisons above a certain threshold. (O(n))
+    of all other xml comparisons. (O(n))
 """
 
 import os
 import re
 import networkx as nx
-from utils import (
+from graphs.utils import (
     parse_drawio_xml,
     tokenise,
     euclidean_subtree_normalization as esn,
@@ -14,14 +14,25 @@ from utils import (
 )
 
 base_path = "data/Lab 3 Final"
-target_file = "71-4-48.xml"
-threshold = 0.95
+target_file = "26-3-48.xml"
+output_log = "outputT.txt"
 MTM = 3
-passed = []
+
+
+def print_log(*args, sep=" ", end="\n", file_path=output_log):
+    message = sep.join(str(arg) for arg in args) + end
+
+    # 1. Print to console
+    print(*args, sep=sep, end=end)
+
+    # 2. Append to file
+    with open(file_path, "a", encoding="utf-8") as f:
+        f.write(message)
 
 
 def get_token_sequence(xml_path):
     nodes, edges = parse_drawio_xml(xml_path)
+    print(f"Extracted {len(nodes)} nodes and {len(edges)} connections.")
 
     G = nx.MultiGraph()
     for node_id, data in nodes.items():
@@ -73,13 +84,10 @@ target_files = [filename for attempt, filename in latest_attempts.values()]
 for file in target_files:
     if file == target_file:
         continue
+    print_log(f"======= Processing {file} ==========")
 
     compare_tokens = get_token_sequence(os.path.join(base_path, file))
+    print_log(compare_tokens)
+
     similarity_score = compute_gst_similarity(target_tokens, compare_tokens)
-
-    if similarity_score > threshold:
-        passed.append((file, similarity_score))
-
-passed = sorted(passed, key=lambda x: x[1], reverse=True)
-for diagram in passed:
-    print(f"{diagram[0]}: {diagram[1]:.2%}")
+    print_log(f"Similarity score: {similarity_score}")

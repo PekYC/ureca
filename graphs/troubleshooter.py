@@ -3,7 +3,7 @@
 """
 
 import xml.etree.ElementTree as ET
-from utils import parse_drawio_xml
+from graphs.utils import parse_drawio_xml
 
 file_path = "data/Lab 3 Final/191-5-48.xml"
 

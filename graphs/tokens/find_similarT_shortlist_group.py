@@ -7,7 +7,7 @@ import os
 import re
 from itertools import combinations
 import networkx as nx
-from utils import (
+from graphs.utils import (
     parse_drawio_xml,
     tokenise,
     euclidean_subtree_normalization as esn,

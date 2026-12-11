@@ -7,7 +7,7 @@ import os
 import networkx as nx
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
-from utils import parse_drawio_xml
+from graphs.utils import parse_drawio_xml
 
 
 INPUT_PATH = "data/Lab 3 Final"

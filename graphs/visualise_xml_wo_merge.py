@@ -8,7 +8,7 @@ import sys
 import networkx as nx
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
-from utils import parse_drawio_xml
+from graphs.utils import parse_drawio_xml
 
 
 FILE_PATH = "data/Lab 3 Final/253-4-48.xml"

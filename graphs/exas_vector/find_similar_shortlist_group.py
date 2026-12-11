@@ -5,7 +5,7 @@
 
 
 import networkx as nx
-from utils import (
+from graphs.utils import (
     parse_drawio_xml,
     merge_attributes_into_dictionary,
     convert_to_vector,

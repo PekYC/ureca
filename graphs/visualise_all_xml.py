@@ -6,7 +6,7 @@
 import os
 import networkx as nx
 import matplotlib.pyplot as plt
-from utils import parse_drawio_xml, merge_attributes_into_dictionary
+from graphs.utils import parse_drawio_xml, merge_attributes_into_dictionary
 
 
 INPUT_PATH = "data/Lab 3 Final"
