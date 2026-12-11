@@ -2,7 +2,7 @@ import networkx as nx
 import numpy as np
 from utils import parse_drawio_xml, tokenise, euclidean_subtree_normalization as esn
 
-file = "data/Lab 3 Final/106-4-48.xml"
+file = "data/Lab 3 Final/71-4-48.xml"
 
 nodes, edges = parse_drawio_xml(file)
 G = nx.MultiGraph()
@@ -23,10 +23,7 @@ G.add_edges_from(
 
 structure_blocks, detail_blocks = tokenise(G)
 assert len(structure_blocks) == len(detail_blocks)
-# print(structure_blocks)
-# print(detail_blocks)
 
 sorted_structure, sorted_detail = esn(structure_blocks, detail_blocks)
 
-print(structure_blocks)
 print(sorted_structure)

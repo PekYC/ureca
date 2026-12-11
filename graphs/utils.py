@@ -581,3 +581,51 @@ def euclidean_subtree_normalization(structure_arr, detail_arr):
     return sorted_structure, sorted_detail
         
 
+def greedy_string_tiling(A, B, MTM=3):
+    highlighted_A = [False] * len(A)
+    highlighted_B = [False] * len(B)
+    tiles = []  # List of (start_A, start_B, length)
+    total_matched = 0
+
+    while True:
+        longest_len = MTM
+        best_matches = [] # Array of (start_A, start_B, length)
+
+        for i in range(len(A)):
+            if highlighted_A[i]:
+                continue
+
+            for j in range(len(B)):
+                if highlighted_B[j]:
+                    continue
+
+                length = 0
+                while (i + length < len(A) 
+                       and j + length < len(B) 
+                       and not highlighted_A[i + length]
+                       and not highlighted_B[j + length]
+                       and A[i + length] == B[j + length]): # If matched and not highlighted
+                    length += 1
+
+                if length > longest_len:
+                    longest_len = length
+                    best_matches = [(i, j, length)]
+                elif length == longest_len:
+                    best_matches.append((i, j, length))
+
+        for start_A, start_B, length in best_matches:
+            already_used = (
+                any(highlighted_A[start_A: start_A+length])
+                or any(highlighted_B[start_B: start_B+length])
+            )
+            if not already_used:
+                for k in range(length):
+                    highlighted_A[start_A + k] = True
+                    highlighted_B[start_B + k] = True
+                tiles.append((start_A, start_B, length))
+                total_matched += length
+
+        if longest_len == MTM:
+            break
+
+    return tiles, total_matched
