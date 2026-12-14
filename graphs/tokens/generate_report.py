@@ -63,18 +63,7 @@ def get_token_sequence(xml_path: str) -> list[str]:
 
 def precompute_pairwise_scores(data_path: str, mtm: int = MTM) -> dict[tuple[str, str], float]:
     """Precompute GST similarity for every unique pair of latest submissions."""
-    pattern = re.compile(r"^(\d+)-(\d+)-.*\.xml$")
-    latest_attempts = {}
-    for file in os.listdir(data_path):
-        match = pattern.match(file)
-        if not match:
-            continue
-        user_id = match.group(1)
-        attempt = int(match.group(2))
-        if user_id not in latest_attempts or attempt > latest_attempts[user_id][0]:
-            latest_attempts[user_id] = (attempt, file)
-
-    target_files = sorted(filename for _, filename in latest_attempts.values())
+    target_files = sorted(x for x in os.listdir(data_path) if x.endswith(".xml"))
     print(f"Tokenising {len(target_files)} unique final submissions...")
 
     token_sequences = {

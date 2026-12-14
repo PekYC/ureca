@@ -103,7 +103,7 @@ def parse_drawio_xml(file_path):
         t = max(0.0, min(1.0, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy)))
         return math.hypot(px - (x1 + t * dx), py - (y1 + t * dy))
 
-    def findIntended(nodes, point_x, point_y, threshold=15.0):
+    def findIntended(nodes, point_x, point_y, threshold=20.0):
         closest_node = None
         min_dist = float("inf")
 
