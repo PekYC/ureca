@@ -20,9 +20,9 @@ from graphs.utils import (
     greedy_string_tiling as gst,
 )
 
-DATA_PATH = "data/Lab 3 Final"
-GT_FILE = "data/Lab 3 Final/plagiarisms.txt"
-OUTPUT_GRAPH = "benchmark_graphs/tokens.png"
+DATA_PATH = "data/Lab 3 Augmented"
+GT_FILE = "data/Lab 3 Augmented/plagiarisms.txt"
+OUTPUT_GRAPH = "benchmark_graphs/Lab 3 Augmented/tokens.png"
 MTM = 3
 THRESHOLDS = np.round(np.arange(0.90, 1.01, 0.02), 2).tolist()
 

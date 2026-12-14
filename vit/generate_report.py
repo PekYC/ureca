@@ -99,7 +99,7 @@ def evaluate_threshold(data_path: str, index_file: str, gt_file: str, thresholds
 
     return results
 
-results = evaluate_threshold("data/Lab 3 Final", "vit/faiss_index", "data/Lab 3 Final/plagiarisms.txt", np.round(np.arange(0.890, 1.001, 0.005), 3).tolist())
+results = evaluate_threshold("data/Lab 3 Augmented", "vit/faiss_index", "data/Lab 3 Augmented/plagiarisms.txt", np.round(np.arange(0.890, 1.001, 0.005), 3).tolist())
 
 keys = sorted(results.keys())
 
@@ -137,7 +137,7 @@ plt.grid(True, linestyle='--', alpha=0.7)
 plt.tight_layout()
 
 # Display the chart
-plt.savefig("benchmark_graphs/vit.png")
+plt.savefig("benchmark_graphs/Lab 3 Augmented/vit.png")
 plt.show()
 
 
