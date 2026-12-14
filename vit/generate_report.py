@@ -17,13 +17,16 @@ def load_gt(filepath: str) -> set[tuple[str, str]]:
 
     return gt
 
-def precompute_vectors(data_path: str) -> dict[str, np.ndarray]:
+def precompute_vectors(data_path: str, mean_vec: np.ndarray | None = None) -> dict[str, np.ndarray]:
     images = sorted(x for x in os.listdir(data_path) if x.endswith(".png"))
     vectors = {}
     for image in images:
         with Image.open(os.path.join(data_path, image)) as img:
             img_vector = extract_features(img)
             faiss.normalize_L2(img_vector)
+            if mean_vec is not None:
+                img_vector = (img_vector - mean_vec).astype("float32")
+                faiss.normalize_L2(img_vector)
             vectors[image] = img_vector
     return vectors
 
@@ -34,15 +37,18 @@ def find_plagiarised(
     vectors: dict[str, np.ndarray] | None = None,
     index=None,
     image_filenames: list[str] | None = None,
+    metadata_file: str = "vit/index_centering_metadata.json",
+    mean_vec_file: str | None = "vit/mean_vec.npy",
 ) -> dict[str, list[str]]:
     output = {}
     if index is None:
         index = load_index(index_file)
     if image_filenames is None:
-        with open("vit/index_metadata.json", "r") as f:
+        with open(metadata_file, "r") as f:
             image_filenames = json.load(f)
     if vectors is None:
-        vectors = precompute_vectors(data_path)
+        mean_vec = np.load(mean_vec_file) if (mean_vec_file and os.path.exists(mean_vec_file)) else None
+        vectors = precompute_vectors(data_path, mean_vec=mean_vec)
 
     for image, img_vector in vectors.items():
         D, I = check_duplicate(index, img_vector, threshold)
@@ -56,14 +62,22 @@ def find_plagiarised(
 
     return output
 
-def evaluate_threshold(data_path: str, index_file: str, gt_file: str, thresholds: list[float]) -> dict:
+def evaluate_threshold(
+    data_path: str,
+    index_file: str,
+    gt_file: str,
+    thresholds: list[float],
+    metadata_file: str = "vit/index_centering_metadata.json",
+    mean_vec_file: str | None = "vit/mean_vec.npy",
+) -> dict:
     gt = load_gt(gt_file)
     index = load_index(index_file)
-    with open("vit/index_metadata.json", "r") as f:
+    with open(metadata_file, "r") as f:
         image_filenames = json.load(f)
 
-    print(f"Extracting embeddings once on {device}...")
-    vectors = precompute_vectors(data_path)
+    mean_vec = np.load(mean_vec_file) if (mean_vec_file and os.path.exists(mean_vec_file)) else None
+    print(f"Extracting embeddings once on {device} (centered={mean_vec is not None})...")
+    vectors = precompute_vectors(data_path, mean_vec=mean_vec)
     results = {}
 
     print(f"{'Threshold':<10} | {'Precision':<10} | {'Recall':<10} | {'TP':<4} | {'FP':<4} | {'FN':<4}")
@@ -73,6 +87,7 @@ def evaluate_threshold(data_path: str, index_file: str, gt_file: str, thresholds
         plagiarised_dict = find_plagiarised(
             data_path, index_file, thresh,
             vectors=vectors, index=index, image_filenames=image_filenames,
+            metadata_file=metadata_file, mean_vec_file=mean_vec_file,
         )
 
         predicted_pairs = set()
@@ -99,7 +114,14 @@ def evaluate_threshold(data_path: str, index_file: str, gt_file: str, thresholds
 
     return results
 
-results = evaluate_threshold("data/Lab 3 Augmented", "vit/faiss_index", "data/Lab 3 Augmented/plagiarisms.txt", np.round(np.arange(0.890, 1.001, 0.005), 3).tolist())
+results = evaluate_threshold(
+    "data/Lab 3 Augmented",
+    "vit/faiss_index_centering",
+    "data/Lab 3 Augmented/plagiarisms.txt",
+    np.round(np.arange(0.50, 0.975, 0.025), 3).tolist(),
+    metadata_file="vit/index_centering_metadata.json",
+    mean_vec_file="vit/mean_vec.npy",
+)
 
 keys = sorted(results.keys())
 
@@ -127,7 +149,7 @@ plt.plot(keys, recall, label='Recall', marker='s', color='#ff7f0e', linewidth=2)
 plt.plot(keys, f1, label='F1 Score', marker='^', color='#2ca02c', linewidth=2)
 
 # Formatting the chart
-plt.title('Precision, Recall, and F1 Score by Parameter (ViT)')
+plt.title('Precision, Recall, and F1 Score by Parameter (ViT Centered)')
 plt.xlabel('Parameter Key')
 plt.ylabel('Score (0.0 to 1.0)')
 plt.xticks(keys, rotation=45, ha="right") # Ensure all keys show up cleanly on the X-axis
@@ -137,7 +159,8 @@ plt.grid(True, linestyle='--', alpha=0.7)
 plt.tight_layout()
 
 # Display the chart
-plt.savefig("benchmark_graphs/Lab 3 Augmented/vit.png")
+os.makedirs("benchmark_graphs/Lab 3 Augmented", exist_ok=True)
+plt.savefig("benchmark_graphs/Lab 3 Augmented/vit_centered.png")
 plt.show()
 
 

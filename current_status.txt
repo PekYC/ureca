@@ -20,11 +20,12 @@ Have:
 
 
 To Do:
-- Curate dataset with stricter plagiarisms (make fake plagiarisms if needed)
+- Curate dataset with stricter plagiarisms (make fake plagiarisms if needed) [100%]
 - Using the "main method", check how attributes affect accuracy [50%]
 - Using the "main method", check how cropping a graph affects the similarity score
 - Experiment VIT using different GPU models
--- Use CUDA
+-- Implement mean-centering
+-- Use CUDA [100%]
 - Improve .xml to graph conversion [100%]
 - Experiment with Greedy String Tiling method. [100%]
 -- Find a way to traverse the graph
