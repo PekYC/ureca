@@ -32,7 +32,7 @@ def main():
         image_filenames = json.load(f)
 
     with Image.open(args.image) as img:
-        query_vec = extract_features(model, transforms, img, pool=cfg["pool"])
+        query_vec = extract_features(model, transforms, img, pool=cfg["pool"], backend=cfg["backend"])
         faiss.normalize_L2(query_vec)
 
     if args.centered:

@@ -37,7 +37,7 @@ def main():
     for image in image_files:
         full_path = os.path.join(args.data, image)
         with Image.open(full_path) as img:
-            vec = extract_features(model, transforms, img, pool=cfg["pool"])
+            vec = extract_features(model, transforms, img, pool=cfg["pool"], backend=cfg["backend"])
             faiss.normalize_L2(vec)
             index.add(vec)
             image_filenames.append(image)
